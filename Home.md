@@ -1,1 +1,24 @@
-# Coming soon...
+## Reference
+* [Callbacks](https://github.com/urShadow/Pawn.RakNet/wiki/Callbacks)
+## Download
+* [Pawn.RakNet 1.0](https://github.com/urShadow/Pawn.RakNet/releases/tag/1.0)
+## Installing
+* Place pawnraknet.dll/pawnraknet.so and pawnraknet.cfg inside **plugins** folder
+* Place Pawn.RakNet.inc inside **pawno\include** folder (Windows)
+* Append to **server.cfg**
+    * plugins pawnraknet.dll (Windows)
+    * plugins pawnraknet.so (Linux)
+* Include header to your script
+    ```pawn
+    #include <Pawn.RakNet>
+    ```
+## Configuration (pawnraknet.cfg)
+**The values in parentheses are default values**
+* InterceptIncomingRPC (**true**)
+* InterceptIncomingPacket (**true**)
+* InterceptOutcomingRPC (**true**)
+* InterceptOutcomingPacket (**true**)
+* UseCaching (**false**)
+
+## Compilation
+* Coming soon...
