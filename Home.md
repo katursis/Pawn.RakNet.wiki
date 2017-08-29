@@ -7,7 +7,7 @@ Plugin for **SA:MP 0.3.7 Server** that allows you to work with RakNet in Pawn
 * [Pawn.RakNet 1.0](https://github.com/urShadow/Pawn.RakNet/releases/tag/1.0)
 ## Installing
 * Place pawnraknet.dll/pawnraknet.so and pawnraknet.cfg inside **plugins** folder
-* Place Pawn.RakNet.inc inside **pawno\include** folder (Windows)
+* Place Pawn.RakNet.inc inside **pawno/include** folder (Windows)
 * Append to **server.cfg**
     * plugins pawnraknet.dll (Windows)
     * plugins pawnraknet.so (Linux)
