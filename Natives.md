@@ -19,4 +19,6 @@ native BS_GetNumberOfUnreadBits(BitStream:bs, &number);
 
 native BS_WriteValue(BitStream:bs, {PR_ValueType, Float, _}:...);
 native BS_ReadValue(BitStream:bs, {PR_ValueType, Float, _}:...);
+
+native PR_RegHandler(id, const publicname[], PR_HandlerType:type);
 ```
