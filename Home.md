@@ -6,6 +6,7 @@ Plugin for **SA:MP 0.3.7 Server** that allows you to work with RakNet in Pawn
 ## Reference
 * [Callbacks](https://github.com/urShadow/Pawn.RakNet/wiki/Callbacks)
 * [Natives](https://github.com/urShadow/Pawn.RakNet/wiki/Natives)
+* [Macroses](https://github.com/urShadow/Pawn.RakNet/wiki/Macroses)
 * [Enums](https://github.com/urShadow/Pawn.RakNet/wiki/Enums)
 * [Synchronization structures](https://github.com/urShadow/Pawn.RakNet/wiki/Synchronization-structures)
 ## Download
