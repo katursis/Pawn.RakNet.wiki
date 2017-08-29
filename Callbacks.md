@@ -1,12 +1,7 @@
+**playerid == -1 => send to all players (broadcast)**
 ```pawn    
 forward OnIncomingPacket(playerid, packetid, BitStream:bs);
-```
-```pawn  
 forward OnIncomingRPC(playerid, rpcid, BitStream:bs);
-```
-```pawn  
-forward OnOutcomingPacket(playerid, packetid, BitStream:bs);
-```
-```pawn  
+forward OnOutcomingPacket(playerid, packetid, BitStream:bs); 
 forward OnOutcomingRPC(playerid, rpcid, BitStream:bs);
 ```
