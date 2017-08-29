@@ -1,5 +1,6 @@
 * [Main page](https://github.com/urShadow/Pawn.RakNet/wiki)
 * [Callbacks](https://github.com/urShadow/Pawn.RakNet/wiki/Callbacks)
 * [Natives](https://github.com/urShadow/Pawn.RakNet/wiki/Natives)
+* [Macroses](https://github.com/urShadow/Pawn.RakNet/wiki/Macroses)
 * [Enums](https://github.com/urShadow/Pawn.RakNet/wiki/Enums)
 * [Synchronization structures](https://github.com/urShadow/Pawn.RakNet/wiki/Synchronization-structures)
