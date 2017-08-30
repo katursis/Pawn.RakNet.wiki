@@ -1,2 +1,2 @@
 * [Fix 'surfing invisible' (anticheat)](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-'surfing-invisible'-(anticheat))
-* [Fix 'aimZ invisible' (anticheat)](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-'aimZ'-invisible-(anticheat))
+* [Fix 'aimZ invisible' (anticheat)](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-'aimZ-invisible'-(anticheat))
