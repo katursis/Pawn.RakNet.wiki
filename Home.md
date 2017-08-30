@@ -1,3 +1,4 @@
+Language: **English** | [Русский](https://github.com/urShadow/Pawn.RakNet/wiki/Home_RU)
 # Pawn.RakNet
 Plugin for **SA:MP 0.3.7 Server** that allows you to work with RakNet in Pawn
 ## Main features
