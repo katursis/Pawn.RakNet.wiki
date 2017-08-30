@@ -6,3 +6,4 @@
     * [RPC list](https://github.com/urShadow/Pawn.RakNet/wiki/RPC-list)
     * [Packet list](https://github.com/urShadow/Pawn.RakNet/wiki/Packet-list)
 * **[Examples](https://github.com/urShadow/Pawn.RakNet/wiki/Examples)**
+    * [Fix 'surfing invisible' (anticheat)](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-'surfing-invisible'-(anticheat))
