@@ -24,4 +24,11 @@ Plugin for **SA:MP 0.3.7 Server** that allows you to work with RakNet in Pawn
 * UseCaching (**false**)
 
 ## Compilation
-* Coming soon...
+* Windows
+    * git clone --recursive https://github.com/urShadow/Pawn.RakNet.git
+    * Open Pawn.RakNet/pawnraknet.sln
+    * Build -> Build Solution
+* Linux
+    * git clone --recursive https://github.com/urShadow/Pawn.RakNet.git
+    * cd Pawn.RakNet
+    * make
