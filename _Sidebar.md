@@ -5,6 +5,5 @@
 * [Callbacks](https://github.com/urShadow/Pawn.RakNet/wiki/Callbacks)
 * [Custom handlers](https://github.com/urShadow/Pawn.RakNet/wiki/Custom-handlers)
 * [Functions](https://github.com/urShadow/Pawn.RakNet/wiki/Functions)
-* [Macroses](https://github.com/urShadow/Pawn.RakNet/wiki/Macroses)
 * [Enums](https://github.com/urShadow/Pawn.RakNet/wiki/Enums)
 * **[Examples](https://github.com/urShadow/Pawn.RakNet/wiki/Examples)**
