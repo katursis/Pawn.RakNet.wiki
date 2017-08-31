@@ -16,6 +16,10 @@
     ```pawn
     #include <Pawn.RakNet>
     ```
+* Если вы хотите использовать Pawn.RakNet в filterscript, определите этот define перед подключением
+    ```pawn
+    #define FILTERSCRIPT
+    ```
 ## Конфигурация (pawnraknet.cfg)
 **Значения в круглых скобках являются значениями по умолчанию**
 * InterceptIncomingRPC (**true**)
