@@ -16,6 +16,10 @@ Plugin for **SA:MP 0.3.7 Server** that allows you to work with RakNet in Pawn
     ```pawn
     #include <Pawn.RakNet>
     ```
+* If you want to use Pawn.RakNet in a filterscript, put this define before including
+    ```pawn
+    #define FILTERSCRIPT
+    ```
 ## Configuration (pawnraknet.cfg)
 **The values in parentheses are default values**
 * InterceptIncomingRPC (**true**)
