@@ -6,6 +6,7 @@
 * Отправка RPC и пакетов игроку
 ## Скачать
 * [Pawn.RakNet 1.0](https://github.com/urShadow/Pawn.RakNet/releases/tag/1.0)
+* [Pawn.RakNet 1.0.1](https://github.com/urShadow/Pawn.RakNet/releases/tag/1.0.1)
 ## Установка
 * Расположите **pawnraknet.dll/pawnraknet.so** и **pawnraknet.cfg** в папке **plugins**
 * Расположите **Pawn.RakNet.inc** в папке **pawno/include** (Windows)
