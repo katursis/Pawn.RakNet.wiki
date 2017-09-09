@@ -6,6 +6,7 @@ Plugin for **SA:MP 0.3.7 Server** that allows you to work with RakNet in Pawn
 * Sending RPC and packets to player
 ## Download
 * [Pawn.RakNet 1.0](https://github.com/urShadow/Pawn.RakNet/releases/tag/1.0)
+* [Pawn.RakNet 1.0.1](https://github.com/urShadow/Pawn.RakNet/releases/tag/1.0.1)
 ## Installing
 * Place **pawnraknet.dll/pawnraknet.so** and **pawnraknet.cfg** inside **plugins** folder
 * Place **Pawn.RakNet.inc** inside **pawno/include** folder (Windows)
