@@ -1,3 +1,4 @@
+#### Original: [https://github.com/povargek/AntiVehicleSpawn](https://github.com/povargek/AntiVehicleSpawn)
 ```pawn
 new VehicleDestroyed = 136;
 
