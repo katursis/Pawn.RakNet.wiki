@@ -3,3 +3,4 @@
 * [Logging incoming common synchronization packets](https://github.com/urShadow/Pawn.RakNet/wiki/Logging-incoming-common-synchronization-packets)
 * [Send bullet data](https://github.com/urShadow/Pawn.RakNet/wiki/Send-bullet-data)
 * [SetPlayerDisableKeysSync](https://github.com/urShadow/Pawn.RakNet/wiki/SetPlayerDisableKeysSync)
+* [AntiVehicleSpawn](https://github.com/urShadow/Pawn.RakNet/wiki/AntiVehicleSpawn)
