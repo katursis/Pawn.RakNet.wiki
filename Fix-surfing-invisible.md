@@ -1,3 +1,5 @@
+#### by [povargek](https://github.com/povargek)
+
 ## Variant 1: ignoring bad packet
 ```pawn
 const PLAYER_SYNC = 207;
