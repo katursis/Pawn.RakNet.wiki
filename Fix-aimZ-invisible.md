@@ -1,3 +1,5 @@
+#### by [povargek](https://github.com/povargek)
+
 ```pawn
 const AIM_SYNC = 203;
 
