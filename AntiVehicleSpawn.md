@@ -1,4 +1,5 @@
 #### Original: [https://github.com/povargek/AntiVehicleSpawn](https://github.com/povargek/AntiVehicleSpawn)
+#### Also recommend to use ColAndreas to check that a vehicle in water. [Example](http://forum.sa-mp.com/showpost.php?p=3930515&postcount=44)
 ```pawn
 new VehicleDestroyed = 136;
 
