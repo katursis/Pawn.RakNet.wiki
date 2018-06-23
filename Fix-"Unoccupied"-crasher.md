@@ -16,9 +16,9 @@ IPacket:UNOCCUPIED_SYNC(playerid, BitStream:bs)
         || !(-1.0 <= unoccupiedData[PR_direction][0] <= 1.0)
         || !(-1.0 <= unoccupiedData[PR_direction][1] <= 1.0)
         || !(-1.0 <= unoccupiedData[PR_direction][2] <= 1.0)
-        || !(-15000.0 <=unoccupiedData[PR_position][0] <= 15000.0)
-        || !(-15000.0 <=unoccupiedData[PR_position][1] <= 15000.0)
-        || !(-15000.0 <=unoccupiedData[PR_position][2] <= 15000.0)
+        || !(-15000.0 <= unoccupiedData[PR_position][0] <= 15000.0)
+        || !(-15000.0 <= unoccupiedData[PR_position][1] <= 15000.0)
+        || !(-15000.0 <= unoccupiedData[PR_position][2] <= 15000.0)
     ) {
         return false;
     }
