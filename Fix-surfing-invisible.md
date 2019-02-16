@@ -18,10 +18,7 @@ public OnIncomingPacket(playerid, packetid, BitStream:bs)
         ) {
             if ((floatabs(onFootData[PR_surfingOffsets][0]) >= 10.0) ||
                 (floatabs(onFootData[PR_surfingOffsets][1]) >= 10.0) ||
-                (floatabs(onFootData[PR_surfingOffsets][2]) >= 10.0) ||
-                (floatabs(onFootData[PR_surfingOffsets][0]) <= -10.0) ||
-                (floatabs(onFootData[PR_surfingOffsets][1]) <= -10.0) ||
-                (floatabs(onFootData[PR_surfingOffsets][2]) <= -10.0)
+                (floatabs(onFootData[PR_surfingOffsets][2]) >= 10.0)
             ) {
                 return 0; // ignore bad packet
             } 
@@ -49,10 +46,7 @@ public OnIncomingPacket(playerid, packetid, BitStream:bs)
         ) {
             if ((floatabs(onFootData[PR_surfingOffsets][0]) >= 10.0) ||
                 (floatabs(onFootData[PR_surfingOffsets][1]) >= 10.0) ||
-                (floatabs(onFootData[PR_surfingOffsets][2]) >= 10.0) ||
-                (floatabs(onFootData[PR_surfingOffsets][0]) <= -10.0) ||
-                (floatabs(onFootData[PR_surfingOffsets][1]) <= -10.0) ||
-                (floatabs(onFootData[PR_surfingOffsets][2]) <= -10.0)
+                (floatabs(onFootData[PR_surfingOffsets][2]) >= 10.0)
             ) {
                 onFootData[PR_surfingOffsets][0] = onFootData[PR_surfingOffsets][1] = onFootData[PR_surfingOffsets][2] = 0.0;
 
