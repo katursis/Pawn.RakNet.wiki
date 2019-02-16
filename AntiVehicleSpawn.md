@@ -24,7 +24,7 @@ public OnVehicleDeathRequest(vehicleid, killerid)
 
     GetVehicleHealth(vehicleid, health);
 
-    if (health > 300.0)
+    if (health >= 250.0)
     {
         return 0;
     }
