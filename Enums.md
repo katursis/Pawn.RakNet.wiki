@@ -1,11 +1,11 @@
 ```pawn
-enum PR_HandlerType
+enum PR_EventType
 {
-    PR_INCOMING_RPC,
     PR_INCOMING_PACKET,
-    PR_OUTCOMING_RPC,
+    PR_INCOMING_RPC,
     PR_OUTCOMING_PACKET,
-    PR_NUMBER_OF_HANDLER_TYPES
+    PR_OUTCOMING_RPC,
+    PR_NUMBER_OF_EVENT_TYPES
 };
 
 enum PR_ValueType
@@ -31,7 +31,11 @@ enum PR_ValueType
     PR_CBOOL,
     PR_CSTRING,
 
-    PR_BITS
+    PR_BITS,
+    PR_FLOAT3,
+    PR_FLOAT4,
+    PR_VECTOR,
+    PR_NORM_QUAT
 };
 
 enum PR_PacketPriority
