@@ -101,3 +101,23 @@ enum PR_BulletSync
     PR_weaponId
 };
 ```
+```pawn
+enum PR_SpectatingSync
+{
+    PR_lrKey,
+    PR_udKey,
+    PR_keys,
+    Float:PR_position[3]
+};
+```
+```pawn
+enum PR_WeaponsUpdate
+{
+    PR_targetId,
+    PR_targetActorId,
+    PR_slotWeaponId[PR_MAX_WEAPON_SLOTS],
+    PR_slotWeaponAmmo[PR_MAX_WEAPON_SLOTS],
+
+    PR_slotUpdated[PR_MAX_WEAPON_SLOTS] // helping field
+};
+```
