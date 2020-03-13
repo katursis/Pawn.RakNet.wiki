@@ -26,9 +26,9 @@ IPacket:UNOCCUPIED_SYNC(playerid, BitStream:bs)
         || floatabs(unoccupiedData[PR_velocity][1]) > 100.0
         || floatabs(unoccupiedData[PR_velocity][2]) > 100.0
     ) {
-        return false;
+        return 0;
     }
 
-    return true;
+    return 1;
 }
 ```
