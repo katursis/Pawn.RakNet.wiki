@@ -6,7 +6,7 @@ Incoming/Outcoming
 **Description:**  
 Called every time a player updates his state in vehicle as a driver.
 
-**Parameters:**
+**Parameters (for incoming packet):**
 | Value type | Parameter |
 |----------|----------|
 | PR_UINT8 | packetId |
