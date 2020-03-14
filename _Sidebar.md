@@ -1,7 +1,7 @@
 * [Main page](https://github.com/urShadow/Pawn.RakNet/wiki)
 * [Callbacks](https://github.com/urShadow/Pawn.RakNet/wiki/Callbacks)
 * [Functions](https://github.com/urShadow/Pawn.RakNet/wiki/Functions)
-* [Enums](https://github.com/urShadow/Pawn.RakNet/wiki/Enums)
+* **[Enums](https://github.com/urShadow/Pawn.RakNet/wiki/Enums)
     * [Synchronization structures](https://github.com/urShadow/Pawn.RakNet/wiki/Synchronization-structures)
     * [RPC List](https://github.com/urShadow/Pawn.RakNet/wiki/RPC-List)
     * [Packet List](https://github.com/urShadow/Pawn.RakNet/wiki/Packet-List)
