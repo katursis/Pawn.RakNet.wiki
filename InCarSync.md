@@ -18,8 +18,8 @@ Called every time a player updates his state in vehicle as a driver.
 | `PR_FLOAT3` | position | The position of the vehicle on the X, Y and Z axes |
 | `PR_FLOAT3` | velocity | The velocity of the vehicle on the X, Y and Z axes |
 | `PR_FLOAT` | vehicleHealth | The health of the vehicle |
-| `PR_UINT8` | playerHealth | The health of the driver |
-| `PR_UINT8` | armour | The armour of the driver |
+| `PR_UINT8` | playerHealth | The health of a driver |
+| `PR_UINT8` | armour | The armour of a driver |
 | `PR_BITS` (2) | additionalKey |  |
 | `PR_BITS` (6) | weaponId | The ID of the weapon a driver is currently holding |
 | `PR_UINT8` | sirenState | Vehicle siren state |
