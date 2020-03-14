@@ -1,5 +1,3 @@
-# InCarSync (packetid: 200)
-
 **Destination:**  
 Incoming/Outcoming
 
