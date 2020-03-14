@@ -1,1 +1,7 @@
+* [OnFootSync (packetid: 207)](https://github.com/urShadow/Pawn.RakNet/wiki/OnFootSync)
 * [InCarSync (packetid: 200)](https://github.com/urShadow/Pawn.RakNet/wiki/InCarSync)
+* [PassengerSync (packetid: 211)](https://github.com/urShadow/Pawn.RakNet/wiki/PassengerSync)
+* [TrailerSync (packetid: 210)](https://github.com/urShadow/Pawn.RakNet/wiki/TrailerSync)
+* [UnoccupiedSync (packetid: 209)](https://github.com/urShadow/Pawn.RakNet/wiki/UnoccupiedSync)
+* [AimSync (packetid: 203)](https://github.com/urShadow/Pawn.RakNet/wiki/AimSync)
+* [BulletSync (packetid: 206)](https://github.com/urShadow/Pawn.RakNet/wiki/BulletSync)
