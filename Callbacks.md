@@ -8,7 +8,7 @@ forward OnOutcomingPacket(playerid, packetid, BitStream:bs);
 forward OnOutcomingRPC(playerid, rpcid, BitStream:bs);
 ```
 **Also available zcmd-style handlers**
-* IRPC (alias IncomingRPC)
-* ORPC (alias OutcomingRPC)
-* IPacket (alias IncomingPacket)
-* OPacket (alias OutcomingPacket)
+* IRPC (IncomingRPC alias)
+* ORPC (OutcomingRPC alias)
+* IPacket (IncomingPacket alias)
+* OPacket (OutcomingPacket alias)
