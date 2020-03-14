@@ -10,7 +10,7 @@ IPacket:UNOCCUPIED_SYNC(playerid, BitStream:bs)
     BS_IgnoreBits(bs, 8); // ignore packetid (byte)
     BS_ReadUnoccupiedSync(bs, unoccupiedData);
  
-    if(floatabs(unoccupiedData[PR_roll][0]) > 1.0
+    if (floatabs(unoccupiedData[PR_roll][0]) > 1.0
         || floatabs(unoccupiedData[PR_roll][1]) > 1.0
         || floatabs(unoccupiedData[PR_roll][2]) > 1.0
         || floatabs(unoccupiedData[PR_direction][0]) > 1.0
