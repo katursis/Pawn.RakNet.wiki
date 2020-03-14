@@ -7,25 +7,25 @@ Incoming/Outcoming
 Called every time a player updates his state in vehicle as a driver.
 
 **Parameters (for incoming packet):**
-| Value type | Parameter |
-|----------|----------|
-| `PR_UINT8` | packetId |
-| `PR_UINT16` | vehicleId |
-| `PR_UINT16` | lrKey |
-| `PR_UINT16` | udKey |
-| `PR_UINT16` | keys |
-| `PR_FLOAT4` | quaternion |
-| `PR_FLOAT3` | position |
-| `PR_FLOAT3` | velocity |
-| `PR_FLOAT` | vehicleHealth |
-| `PR_UINT8` | playerHealth |
-| `PR_UINT8` | armour |
-| `PR_BITS` (2) | additionalKey |
-| `PR_BITS` (6) | weaponId |
-| `PR_UINT8` | sirenState |
-| `PR_UINT8` | landingGearState |
-| `PR_UINT16` | trailerId |
-| `PR_FLOAT` | trainSpeed |
+| Value type | Parameter | Short description |
+|----------|----------|----------|
+| `PR_UINT8` | packetId | The ID of the packet |
+| `PR_UINT16` | vehicleId | The ID of the vehicle synced by the driver |
+| `PR_UINT16` | lrKey | Left or right key state |
+| `PR_UINT16` | udKey | Up or down key state |
+| `PR_UINT16` | keys | Keys a driver is pressing |
+| `PR_FLOAT4` | quaternion | Vehicle's rotation on all axes as a quaternion |
+| `PR_FLOAT3` | position | The position of the vehicle on the X, Y and Z axes |
+| `PR_FLOAT3` | velocity | The velocity of the vehicle on the X, Y and Z axes |
+| `PR_FLOAT` | vehicleHealth | The health of the vehicle |
+| `PR_UINT8` | playerHealth | The health of the driver |
+| `PR_UINT8` | armour | The armour of the driver |
+| `PR_BITS` (2) | additionalKey |  |
+| `PR_BITS` (6) | weaponId | The ID of the weapon a driver is currently holding |
+| `PR_UINT8` | sirenState | Vehicle siren state |
+| `PR_UINT8` | landingGearState |  |
+| `PR_UINT16` | trailerId | The ID of the trailer attached to this vehicle |
+| `PR_FLOAT` | trainSpeed |  |
 
 **Related SA-MP callbacks:**
 * OnPlayerUpdate (when player state is PLAYER_STATE_DRIVER)
