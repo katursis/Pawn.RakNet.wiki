@@ -30,7 +30,7 @@ Called every time a player updates his state in vehicle as a driver.
 **Related SA-MP callbacks:**
 * OnPlayerUpdate (when player state is PLAYER_STATE_DRIVER)
 
-**Example:**
+**Example (as incoming packet):**
 ```
 const VEHICLE_SYNC = 200;
 
