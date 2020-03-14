@@ -7,7 +7,7 @@ IPacket:UNOCCUPIED_SYNC(playerid, BitStream:bs)
 {
     new unoccupiedData[PR_UnoccupiedSync];
  
-    BS_IgnoreBits(bs, 8);
+    BS_IgnoreBits(bs, 8); // ignore packetid (byte)
     BS_ReadUnoccupiedSync(bs, unoccupiedData);
  
     if(floatabs(unoccupiedData[PR_roll][0]) > 1.0
@@ -26,7 +26,7 @@ IPacket:UNOCCUPIED_SYNC(playerid, BitStream:bs)
         || floatabs(unoccupiedData[PR_velocity][1]) > 100.0
         || floatabs(unoccupiedData[PR_velocity][2]) > 100.0
     ) {
-        return 0;
+        return 0; // ignore bad packet
     }
 
     return 1;
