@@ -5,7 +5,13 @@
     * [Synchronization structures](https://github.com/urShadow/Pawn.RakNet/wiki/Synchronization-structures)
     * [RPC List](https://github.com/urShadow/Pawn.RakNet/wiki/RPC-List)
     * [Packet List](https://github.com/urShadow/Pawn.RakNet/wiki/Packet-List)
+        * [OnFootSync](https://github.com/urShadow/Pawn.RakNet/wiki/OnFootSync)
         * [InCarSync](https://github.com/urShadow/Pawn.RakNet/wiki/InCarSync)
+        * [PassengerSync](https://github.com/urShadow/Pawn.RakNet/wiki/PassengerSync)
+        * [TrailerSync](https://github.com/urShadow/Pawn.RakNet/wiki/TrailerSync)
+        * [UnoccupiedSync](https://github.com/urShadow/Pawn.RakNet/wiki/UnoccupiedSync)
+        * [AimSync](https://github.com/urShadow/Pawn.RakNet/wiki/AimSync)
+        * [BulletSync](https://github.com/urShadow/Pawn.RakNet/wiki/BulletSync)
 * **[Examples](https://github.com/urShadow/Pawn.RakNet/wiki/Examples)**
     * [Fix surfing invisible](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-surfing-invisible)
     * [Fix aimZ invisible](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-aimZ-invisible)
