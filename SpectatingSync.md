@@ -13,7 +13,7 @@ Called every time a player updates his state as a spectator.
 | `PR_UINT16` | lrKey | Left or right key state |
 | `PR_UINT16` | udKey | Up or down key state |
 | `PR_UINT16` | keys | Keys a player is pressing |
-| `PR_FLOAT3` | position | The position of the player on the X, Y and Z axes |
+| `PR_FLOAT3` | position | The position of a player on the X, Y and Z axes |
 
 **Related SA-MP callbacks:**
 * OnPlayerUpdate (when player state is PLAYER_STATE_SPECTATING)
