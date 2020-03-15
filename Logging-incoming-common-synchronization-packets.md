@@ -249,4 +249,60 @@ IPacket:SPECTATING_SYNC(playerid, BitStream:bs)
 
     return 1;
 }
+
+IPacket:WEAPONS_UPDATE_SYNC(playerid, BitStream:bs)
+{
+    new weaponsUpdate[PR_WeaponsUpdate];
+    
+    BS_IgnoreBits(bs, 8);
+    BS_ReadWeaponsUpdate(bs, weaponsUpdate);
+
+    printf(
+        "WEAPONS_UPDATE_SYNC[%d]:\ntargetId %d \ntargetActorId %d \nslotWeaponId %d %d %d %d %d %d %d %d %d %d %d %d %d \nslotWeaponAmmo %d %d %d %d %d %d %d %d %d %d %d %d %d \nslotUpdated %d %d %d %d %d %d %d %d %d %d %d %d %d",
+        playerid,
+        weaponsUpdate[PR_targetId],
+        weaponsUpdate[PR_targetActorId],
+        weaponsUpdate[PR_slotWeaponId][0],
+        weaponsUpdate[PR_slotWeaponId][1],
+        weaponsUpdate[PR_slotWeaponId][2],
+        weaponsUpdate[PR_slotWeaponId][3],
+        weaponsUpdate[PR_slotWeaponId][4],
+        weaponsUpdate[PR_slotWeaponId][5],
+        weaponsUpdate[PR_slotWeaponId][6],
+        weaponsUpdate[PR_slotWeaponId][7],
+        weaponsUpdate[PR_slotWeaponId][8],
+        weaponsUpdate[PR_slotWeaponId][9],
+        weaponsUpdate[PR_slotWeaponId][10],
+        weaponsUpdate[PR_slotWeaponId][11],
+        weaponsUpdate[PR_slotWeaponId][12],
+        weaponsUpdate[PR_slotWeaponAmmo][0],
+        weaponsUpdate[PR_slotWeaponAmmo][1],
+        weaponsUpdate[PR_slotWeaponAmmo][2],
+        weaponsUpdate[PR_slotWeaponAmmo][3],
+        weaponsUpdate[PR_slotWeaponAmmo][4],
+        weaponsUpdate[PR_slotWeaponAmmo][5],
+        weaponsUpdate[PR_slotWeaponAmmo][6],
+        weaponsUpdate[PR_slotWeaponAmmo][7],
+        weaponsUpdate[PR_slotWeaponAmmo][8],
+        weaponsUpdate[PR_slotWeaponAmmo][9],
+        weaponsUpdate[PR_slotWeaponAmmo][10],
+        weaponsUpdate[PR_slotWeaponAmmo][11],
+        weaponsUpdate[PR_slotWeaponAmmo][12],
+        weaponsUpdate[PR_slotUpdated][0],
+        weaponsUpdate[PR_slotUpdated][1],
+        weaponsUpdate[PR_slotUpdated][2],
+        weaponsUpdate[PR_slotUpdated][3],
+        weaponsUpdate[PR_slotUpdated][4],
+        weaponsUpdate[PR_slotUpdated][5],
+        weaponsUpdate[PR_slotUpdated][6],
+        weaponsUpdate[PR_slotUpdated][7],
+        weaponsUpdate[PR_slotUpdated][8],
+        weaponsUpdate[PR_slotUpdated][9],
+        weaponsUpdate[PR_slotUpdated][10],
+        weaponsUpdate[PR_slotUpdated][11],
+        weaponsUpdate[PR_slotUpdated][12]
+    );
+
+    return 1;
+}
 ```
