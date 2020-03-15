@@ -24,7 +24,7 @@ Called every time a player updates his state in vehicle as a driver.
 | `PR_BITS` (6) | weaponId | The ID of the weapon a driver is currently holding |
 | `PR_UINT8` | sirenState | Vehicle siren state |
 | `PR_UINT8` | landingGearState | Plane's landing gear state (for Hydra and similar vehicles) |
-| `PR_UINT16` | trailerId | The ID of the trailer attached to this vehicle |
+| `PR_UINT16` | trailerId | The ID of the trailer attached to this vehicle (0 if none) |
 | `PR_FLOAT` | trainSpeed | Train speed (trains special) |
 
 **Related SA-MP callbacks:**
