@@ -21,7 +21,7 @@ Called every time a player updates his state on foot.
 | `PR_BITS` (6) | weaponId | The ID of the weapon a player is currently holding |
 | `PR_UINT8` | specialAction | The [special action](https://wiki.sa-mp.com/wiki/Special_Actions) of a player |
 | `PR_FLOAT3` | velocity | The velocity of a player on the X, Y and Z axes |
-| `PR_FLOAT3` | surfingOffsets | The surfing offsets of a player on the X, Y and Z axes (relative to the surfingVehicleId) |
+| `PR_FLOAT3` | surfingOffsets | The surfing offsets of a player on the X, Y and Z axes (relative to the surfingVehicleId). 0.0 on all offsets if the player isn't surfing |
 | `PR_UINT16` | surfingVehicleId | The ID of the vehicle/object that the player is surfing (0 if none). |
 | `PR_INT16` | animationId | The ID of player's current animation |
 | `PR_INT16` | animationFlags | Additional flags of the current animation |
