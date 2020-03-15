@@ -31,7 +31,7 @@ Called every time a player updates his state in vehicle as a driver.
 * OnPlayerUpdate (when player state is PLAYER_STATE_DRIVER)
 
 **Example (as incoming packet):**
-```
+```pawn
 const VEHICLE_SYNC = 200;
 
 IPacket:VEHICLE_SYNC(playerid, BitStream:bs)
