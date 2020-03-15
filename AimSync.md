@@ -6,6 +6,18 @@ Incoming/Outcoming
 **Description:**  
 Called when a player is aiming or about once per second if not.
 
+**Parameters (for incoming packet):**
+| Value type | Parameter | Short description |
+|----------|----------|----------|
+| `PR_UINT8` | packetId | The ID of the packet |
+| `PR_UINT8` | camMode | The current GTA camera mode |
+| `PR_FLOAT3` | camFrontVec | The current direction of player's aiming on the X, Y and Z axes |
+| `PR_FLOAT3` | camPos | The position of the player's camera on the X, Y and Z axes |
+| `PR_FLOAT` | aimZ |  |
+| `PR_BITS` (2) | weaponState | The [state](https://wiki.sa-mp.com/wiki/Weapon_States) of a player's weapon |
+| `PR_BITS` (6) | camZoom | The game camera zoom level |
+| `PR_UINT8` | aspectRatio | The aspect ratio of a player's camera |
+
 **Related SA-MP callbacks:**
 * None (but some data can be received indefinitely using GetPlayerCameraMode, GetPlayerCameraFrontVector, GetPlayerCameraPos etc.)
 
