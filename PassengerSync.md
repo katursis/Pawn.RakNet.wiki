@@ -12,7 +12,7 @@ Called every time a player updates his state in vehicle as a passenger.
 | `PR_UINT8` | packetId | The ID of the packet |
 | `PR_UINT16` | vehicleId | The ID of the vehicle synced by the passenger |
 | `PR_BITS` (2) | driveBy | 0 if the passenger is not in drive-by mode, otherwise 1 |
-| `PR_BITS` (6) | seatId | The ID of the passenger seat of the player |
+| `PR_BITS` (6) | seatId | The ID of the passenger seat of the player (1 is the front passenger and 2 & 3 are the rear passengers) |
 | `PR_BITS` (2) | additionalKey |  |
 | `PR_BITS` (6) | weaponId | The ID of the weapon a passenger is currently holding |
 | `PR_UINT8` | playerHealth | The health of a passenger |
