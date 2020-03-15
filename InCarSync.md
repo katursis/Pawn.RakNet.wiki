@@ -11,7 +11,7 @@ Called every time a player updates his state in vehicle as a driver.
 |----------|----------|----------|
 | `PR_UINT8` | packetId | The ID of the packet |
 | `PR_UINT16` | vehicleId | The ID of the vehicle synced by the driver |
-| `PR_UINT16` | lrKey | Left or right key state |
+| `PR_UINT16` | lrKey | Left or right key state (if the current key is a left arrow, lrKey is equal to KEY_LEFT, otherwise KEY_RIGHT. 0 if none of the cases) |
 | `PR_UINT16` | udKey | Up or down key state |
 | `PR_UINT16` | keys | Keys (bitmask) a driver is pressing |
 | `PR_FLOAT4` | quaternion | Vehicle's rotation on all axes as a quaternion (W, X, Y, Z) |
