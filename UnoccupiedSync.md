@@ -10,7 +10,7 @@ Called when a player updates the position of a vehicle he's not driving.
 * OnUnoccupiedVehicleUpdate
 
 **Example (as incoming packet):**
-```
+```pawn
 const UNOCCUPIED_SYNC = 209;
 
 IPacket:UNOCCUPIED_SYNC(playerid, BitStream:bs)
