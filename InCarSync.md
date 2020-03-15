@@ -20,7 +20,7 @@ Called every time a player updates his state in vehicle as a driver.
 | `PR_FLOAT` | vehicleHealth | The health of the vehicle |
 | `PR_UINT8` | playerHealth | The health of a driver |
 | `PR_UINT8` | armour | The armour of a driver |
-| `PR_BITS` (2) | additionalKey |  |
+| `PR_BITS` (2) | additionalKey | Additional keys a driver is pressing |
 | `PR_BITS` (6) | weaponId | The ID of the weapon a driver is currently holding |
 | `PR_UINT8` | sirenState | Vehicle siren state |
 | `PR_UINT8` | landingGearState | Plane's landing gear state (for Hydra and similar vehicles). It's also used by vehicles like forklift to sync the state of the forks |
