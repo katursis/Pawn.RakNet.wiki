@@ -53,8 +53,8 @@ enum PR_TrailerSync
 enum PR_PassengerSync
 {
     PR_vehicleId,
-    PR_seatId,
     PR_driveBy,
+    PR_seatId,
     PR_weaponId,
     PR_additionalKey,
     PR_playerHealth,
