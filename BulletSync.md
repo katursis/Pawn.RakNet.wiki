@@ -6,7 +6,7 @@ Incoming/Outcoming
 **Description:**  
 Called every time a player fires a shot from a weapon (only bullet weapons are supported).
 
-**Important note:**
+**Important note:**  
 It won't be called if you fired in vehicle as driver or if you are looking behind with the aim enabled (shooting in air).
 
 **Related SA-MP callbacks:**
