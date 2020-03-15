@@ -1,4 +1,4 @@
-# AimSync (packetid: 203)
+# WeaponsUpdate (packetid: 204)
 
 **Destination:**  
 Incoming/Outcoming
