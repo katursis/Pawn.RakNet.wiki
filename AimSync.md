@@ -10,7 +10,7 @@ Called when a player is aiming or about once per second if not.
 * None
 
 **Example (as incoming packet):**
-```
+```pawn
 const AIM_SYNC = 203;
 
 IPacket:AIM_SYNC(playerid, BitStream:bs)
