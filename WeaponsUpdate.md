@@ -7,7 +7,7 @@ Incoming/Outcoming
 Called only when a player actually updates his weapon/ammo in any of the slots.
 
 **Related SA-MP callbacks:**
-* None (but this data can be received indefinitely through GetPlayerWeaponData)
+* None (but this data can be received indefinitely using GetPlayerWeaponData)
 
 **Example (as incoming packet):**
 ```pawn
