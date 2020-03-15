@@ -11,7 +11,7 @@ Called when a player updates the position of a vehicle he's not driving.
 |----------|----------|----------|
 | `PR_UINT8` | packetId | The ID of the packet |
 | `PR_UINT16` | vehicleId | The ID of the vehicle synced by a player |
-| `PR_UINT8` | seatId | The ID of the seat if the player is a passenger |
+| `PR_UINT8` | seatId | The ID of the seat if the player is a passenger (0 = not in vehicle, 1 = front passenger, 2 = backleft, 3 = backright, 4+ is for coach/bus etc. with many passenger seats) |
 | `PR_FLOAT3` | roll | The roll of the vehicle on the X, Y and Z axes |
 | `PR_FLOAT3` | direction | The direction of the vehicle on the X, Y and Z axes |
 | `PR_FLOAT3` | position | The position of the vehicle on the X, Y and Z axes |
