@@ -17,7 +17,7 @@ It won't be called if you fired in vehicle as driver or if you are looking behin
 | `PR_UINT16` | hitId | The ID of the player, vehicle or object that was hit |
 | `PR_FLOAT3` | origin | The position of where the bullet originated from on the X, Y and Z axes |
 | `PR_FLOAT3` | hitPos | The position of where the bullet hit on the X, Y and Z axes |
-| `PR_FLOAT3` | offsets | The offsets at which the shot hit on the X, Y and Z axes (relative to the hitid) |
+| `PR_FLOAT3` | offsets | The offsets at which the shot hit on the X, Y and Z axes (relative to the hitId) |
 | `PR_UINT8` | weaponId | The ID of the weapon shot by the player |
 
 **Related SA-MP callbacks:**
