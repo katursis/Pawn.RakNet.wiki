@@ -12,6 +12,8 @@
         * [UnoccupiedSync](https://github.com/urShadow/Pawn.RakNet/wiki/UnoccupiedSync)
         * [AimSync](https://github.com/urShadow/Pawn.RakNet/wiki/AimSync)
         * [BulletSync](https://github.com/urShadow/Pawn.RakNet/wiki/BulletSync)
+        * [SpectatingSync](https://github.com/urShadow/Pawn.RakNet/wiki/SpectatingSync)
+        * [WeaponsUpdate](https://github.com/urShadow/Pawn.RakNet/wiki/WeaponsUpdate)
 * **[Examples](https://github.com/urShadow/Pawn.RakNet/wiki/Examples)**
     * [Fix surfing invisible](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-surfing-invisible)
     * [Fix aimZ invisible](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-aimZ-invisible)
