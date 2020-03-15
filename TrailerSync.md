@@ -10,7 +10,7 @@ Called when a player updates the position of a trailer.
 * OnTrailerUpdate
 
 **Example (as incoming packet):**
-```
+```pawn
 const TRAILER_SYNC = 210;
 
 IPacket:TRAILER_SYNC(playerid, BitStream:bs)
