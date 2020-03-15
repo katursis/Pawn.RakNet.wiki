@@ -17,7 +17,7 @@ Called every time a player updates his state on foot.
 | `PR_FLOAT4` | quaternion | Player's rotation on all axes as a quaternion (W, X, Y, Z) |
 | `PR_UINT8` | health | The health of a player |
 | `PR_UINT8` | armour | The armour of a player |
-| `PR_BITS` (2) | additionalKey |  |
+| `PR_BITS` (2) | additionalKey | Additional keys a player is pressing |
 | `PR_BITS` (6) | weaponId | The ID of the weapon a player is currently holding |
 | `PR_UINT8` | specialAction | The [special action](https://wiki.sa-mp.com/wiki/Special_Actions) of a player |
 | `PR_FLOAT3` | velocity | The velocity of a player on the X, Y and Z axes |
