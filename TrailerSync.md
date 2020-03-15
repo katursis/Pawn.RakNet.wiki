@@ -4,7 +4,7 @@
 Incoming/Outcoming
 
 **Description:**  
-Called every time a player updates the position of a trailer.
+Called when a player updates the position of a trailer.
 
 **Related SA-MP callbacks:**
 * OnTrailerUpdate
