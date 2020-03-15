@@ -53,8 +53,8 @@ enum PR_TrailerSync
 enum PR_PassengerSync
 {
     PR_vehicleId,
-    PR_driveBy,
     PR_seatId,
+    PR_driveBy,
     PR_weaponId,
     PR_additionalKey,
     PR_playerHealth,
@@ -85,8 +85,8 @@ enum PR_AimSync
     Float:PR_camFrontVec[3],
     Float:PR_camPos[3],
     Float:PR_aimZ,
-    PR_weaponState,
     PR_camZoom,
+    PR_weaponState,
     PR_aspectRatio
 };
 ```
