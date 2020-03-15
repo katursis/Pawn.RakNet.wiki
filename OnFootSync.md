@@ -10,7 +10,7 @@ Called every time a player updates his state on foot.
 * OnPlayerUpdate (when player state is PLAYER_STATE_ONFOOT)
 
 **Example (as incoming packet):**
-```
+```pawn
 const PLAYER_SYNC = 207;
 
 IPacket:PLAYER_SYNC(playerid, BitStream:bs)
