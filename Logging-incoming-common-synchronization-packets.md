@@ -6,6 +6,8 @@ const TRAILER_SYNC = 210;
 const UNOCCUPIED_SYNC = 209;
 const AIM_SYNC = 203;
 const BULLET_SYNC = 206;
+const SPECTATING_SYNC = 212;
+const WEAPONS_UPDATE_SYNC = 204;
 
 IPacket:PLAYER_SYNC(playerid, BitStream:bs)
 {
@@ -222,6 +224,27 @@ IPacket:BULLET_SYNC(playerid, BitStream:bs)
         bulletData[PR_offsets][1],
         bulletData[PR_offsets][2],
         bulletData[PR_weaponId]
+    );
+
+    return 1;
+}
+
+IPacket:SPECTATING_SYNC(playerid, BitStream:bs)
+{
+    new spectatingData[PR_SpectatingSync];
+    
+    BS_IgnoreBits(bs, 8);
+    BS_ReadSpectatingSync(bs, spectatingData);
+
+    printf(
+        "SPECTATING_SYNC[%d]:\nlrKey %d \nudKey %d \nkeys %d \nposition: %.2f %.2f %.2f",
+        playerid,
+        spectatingData[PR_lrKey],
+        spectatingData[PR_udKey],
+        spectatingData[PR_keys],
+        spectatingData[PR_position][0],
+        spectatingData[PR_position][1],
+        spectatingData[PR_position][2]
     );
 
     return 1;
