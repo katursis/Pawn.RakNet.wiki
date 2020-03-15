@@ -10,7 +10,7 @@ Called every time a player updates his state in vehicle as a passenger.
 * OnPlayerUpdate (when player state is PLAYER_STATE_PASSENGER)
 
 **Example (as incoming packet):**
-```
+```pawn
 const PASSENGER_SYNC = 211;
 
 IPacket:PASSENGER_SYNC(playerid, BitStream:bs)
