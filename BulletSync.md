@@ -13,7 +13,7 @@ It won't be called if you fired in vehicle as driver or if you are looking behin
 * OnPlayerWeaponShot (some missed parameters can be obtained using GetPlayerLastShotVectors)
 
 **Example (as incoming packet):**
-```
+```pawn
 const BULLET_SYNC = 206;
 
 IPacket:BULLET_SYNC(playerid, BitStream:bs)
