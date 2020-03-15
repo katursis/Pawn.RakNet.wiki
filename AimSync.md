@@ -7,7 +7,7 @@ Incoming/Outcoming
 Called when a player is aiming or about once per second if not.
 
 **Related SA-MP callbacks:**
-* None
+* None (but some data can be received indefinitely through GetPlayerCameraMode, GetPlayerFrontVector, GetPlayerCameraPos etc.)
 
 **Example (as incoming packet):**
 ```pawn
