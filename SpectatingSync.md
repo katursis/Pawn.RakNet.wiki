@@ -11,7 +11,7 @@ Called every time a player updates his state as a spectator.
 |----------|----------|----------|
 | `PR_UINT8` | packetId | The ID of the packet |
 | `PR_UINT16` | lrKey | Left/right key state (if the current key is a left arrow, lrKey equals KEY_LEFT, otherwise KEY_RIGHT. 0 if none of the cases) |
-| `PR_UINT16` | udKey | Up or down key state |
+| `PR_UINT16` | udKey | Up/down key state (if the current key is an up arrow, udKey equals KEY_UP, otherwise KEY_DOWN. 0 if none of the cases) |
 | `PR_UINT16` | keys | Keys (bitmask) a player is pressing |
 | `PR_FLOAT3` | position | The position of a player on the X, Y and Z axes |
 
