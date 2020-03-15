@@ -4,7 +4,7 @@
 Incoming/Outcoming
 
 **Description:**  
-Called every time a player updates the position of a vehicle he's not driving.
+Called when a player updates the position of a vehicle he's not driving.
 
 **Related SA-MP callbacks:**
 * OnUnoccupiedVehicleUpdate
