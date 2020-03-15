@@ -12,7 +12,7 @@ Called only when a player actually updates his weapon/ammo in any of the slots.
 | `PR_UINT8` | packetId | The ID of the packet |
 | `PR_UINT16` | targetId | The ID of a player which is aimed by the player |
 | `PR_UINT16` | targetActorId | The ID of an actor which is aimed by the player |
-| `PR_UINT8` | slotId | The weapon slot to store data in. |
+| `PR_UINT8` | slotId | The weapon slot to store data in |
 | `PR_UINT8` | slotWeaponId | The weapon ID in the specified slot |
 | `PR_UINT16` | slotWeaponAmmo | The ammo in the specified slot |
 
