@@ -35,7 +35,13 @@ enum PR_ValueType
     PR_FLOAT3,
     PR_FLOAT4,
     PR_VECTOR,
-    PR_NORM_QUAT
+    PR_NORM_QUAT,
+
+    PR_STRING8,
+    PR_STRING32,
+
+    // shift the write or read pointer
+    PR_IGNORE_BITS,
 };
 
 enum PR_PacketPriority
