@@ -4,7 +4,7 @@
 Incoming/Outcoming
 
 **Description:**  
-Called every time a player updates his state as spectator.
+Called every time a player updates his state as a spectator.
 
 **Related SA-MP callbacks:**
 * OnPlayerUpdate (when player state is PLAYER_STATE_SPECTATING)
