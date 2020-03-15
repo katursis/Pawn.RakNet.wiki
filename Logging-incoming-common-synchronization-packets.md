@@ -258,7 +258,7 @@ IPacket:WEAPONS_UPDATE_SYNC(playerid, BitStream:bs)
     BS_ReadWeaponsUpdate(bs, weaponsUpdate);
 
     printf(
-        "WEAPONS_UPDATE_SYNC[%d]:\ntargetId %d \ntargetActorId %d \nslotWeaponId %d %d %d %d %d %d %d %d %d %d %d %d %d \nslotWeaponAmmo %d %d %d %d %d %d %d %d %d %d %d %d %d \nslotUpdated %d %d %d %d %d %d %d %d %d %d %d %d %d",
+        "WEAPONS_UPDATE_SYNC[%d]:\ntargetId %d \ntargetActorId %d \nslotWeaponId %d %d %d %d %d %d %d %d %d %d %d %d %d \nslotWeaponAmmo %d %d %d %d %d %d %d %d %d %d %d %d %d",
         playerid,
         weaponsUpdate[PR_targetId],
         weaponsUpdate[PR_targetActorId],
@@ -287,20 +287,7 @@ IPacket:WEAPONS_UPDATE_SYNC(playerid, BitStream:bs)
         weaponsUpdate[PR_slotWeaponAmmo][9],
         weaponsUpdate[PR_slotWeaponAmmo][10],
         weaponsUpdate[PR_slotWeaponAmmo][11],
-        weaponsUpdate[PR_slotWeaponAmmo][12],
-        weaponsUpdate[PR_slotUpdated][0],
-        weaponsUpdate[PR_slotUpdated][1],
-        weaponsUpdate[PR_slotUpdated][2],
-        weaponsUpdate[PR_slotUpdated][3],
-        weaponsUpdate[PR_slotUpdated][4],
-        weaponsUpdate[PR_slotUpdated][5],
-        weaponsUpdate[PR_slotUpdated][6],
-        weaponsUpdate[PR_slotUpdated][7],
-        weaponsUpdate[PR_slotUpdated][8],
-        weaponsUpdate[PR_slotUpdated][9],
-        weaponsUpdate[PR_slotUpdated][10],
-        weaponsUpdate[PR_slotUpdated][11],
-        weaponsUpdate[PR_slotUpdated][12]
+        weaponsUpdate[PR_slotWeaponAmmo][12]
     );
 
     return 1;
