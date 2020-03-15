@@ -85,8 +85,8 @@ enum PR_AimSync
     Float:PR_camFrontVec[3],
     Float:PR_camPos[3],
     Float:PR_aimZ,
-    PR_camZoom,
     PR_weaponState,
+    PR_camZoom,
     PR_aspectRatio
 };
 ```
