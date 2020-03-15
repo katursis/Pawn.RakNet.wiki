@@ -2,6 +2,7 @@
 const PLAYER_SYNC = 207;
 const VEHICLE_SYNC = 200;
 const PASSENGER_SYNC = 211;
+const SPECTATING_SYNC = 212;
 
 enum eDisabledKeys
 {
@@ -84,6 +85,21 @@ IPacket:PASSENGER_SYNC(playerid, BitStream:bs)
 
     BS_SetWriteOffset(bs, 8);
     BS_WritePassengerSync(bs, passengerData);
+
+    return 1;
+}
+
+IPacket:SPECTATING_SYNC(playerid, BitStream:bs)
+{
+    new spectatingData[PR_SpectatingSync];
+
+    BS_IgnoreBits(bs, 8);
+    BS_ReadSpectatingSync(bs, spectatingData);
+
+    ProcessDisabledKeys(playerid, spectatingData[PR_lrKey], spectatingData[PR_udKey], spectatingData[PR_keys]);
+
+    BS_SetWriteOffset(bs, 8);
+    BS_WriteSpectatingSync(bs, spectatingData);
 
     return 1;
 }
