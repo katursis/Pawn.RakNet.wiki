@@ -13,7 +13,7 @@ Called every time a player updates his state in vehicle as a driver.
 | `PR_UINT16` | vehicleId | The ID of the vehicle synced by the driver |
 | `PR_UINT16` | lrKey | Left or right key state |
 | `PR_UINT16` | udKey | Up or down key state |
-| `PR_UINT16` | keys | Keys a driver is pressing |
+| `PR_UINT16` | keys | Keys (bitmask) a driver is pressing |
 | `PR_FLOAT4` | quaternion | Vehicle's rotation on all axes as a quaternion |
 | `PR_FLOAT3` | position | The position of the vehicle on the X, Y and Z axes |
 | `PR_FLOAT3` | velocity | The velocity of the vehicle on the X, Y and Z axes |
