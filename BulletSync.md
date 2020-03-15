@@ -7,7 +7,7 @@ Incoming/Outcoming
 Called every time a player fires a shot from a weapon (only bullet weapons are supported).
 
 **Related SA-MP callbacks:**
-* OnPlayerWeaponShot
+* OnPlayerWeaponShot (some missed parameters can be obtained using GetPlayerLastShotVectors)
 
 **Example (as incoming packet):**
 ```
