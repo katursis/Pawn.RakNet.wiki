@@ -26,6 +26,9 @@ Called every time a player updates his state on foot.
 | `PR_INT16` | animationId | The ID of player's current animation |
 | `PR_INT16` | animationFlags | Additional flags of the current animation |
 
+**Note:**  
+If player is surfing on object, surfingVehicleId will store it's ID as "objectid + MAX_VEHICLES (offset)".
+
 **Related SA-MP callbacks:**
 * OnPlayerUpdate (when player state is PLAYER_STATE_ONFOOT)
 
