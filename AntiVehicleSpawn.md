@@ -112,7 +112,7 @@ stock CA_IsVehicleInWater(vehicleid, &Float:depth, &Float:vehicledepth)
 		{
 			if(modelids[i] == WATER_OBJECT)
 			{
-				depth = INFINITY;
+				depth = FLOAT_INFINITY;
 
 				for(j = 0; j < collisions; j++)
 				{
