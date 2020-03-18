@@ -56,8 +56,8 @@ forward OnVehicleRequestDeath(vehicleid, killerid);
 public OnVehicleRequestDeath(vehicleid, killerid)
 {
 	new Float:X, Float:Y, Float:Z, Float:health;
-	GetVehiclePos(vehicleid,X,Y,Z);
-	MapAndreas_FindZ_For2DCoord(X,Y,Z);
+	GetVehiclePos(vehicleid, X, Y, Z);
+	MapAndreas_FindZ_For2DCoord(X, Y, Z);
 	GetVehicleHealth(vehicleid, health);
 	
 	if(health >= 250.0 && Z != 0.0) // If car above the water MapAndreas return a height 0.0
