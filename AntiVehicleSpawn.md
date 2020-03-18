@@ -15,11 +15,11 @@ IRPC:VehicleDestroyed(playerid, BitStream:bs)
         return 0;
     }
 
-    return OnVehicleDeathRequest(vehicleid, playerid);
+    return OnVehicleRequestDeath(vehicleid, playerid);
 }
 
-forward OnVehicleDeathRequest(vehicleid, killerid);
-public OnVehicleDeathRequest(vehicleid, killerid)
+forward OnVehicleRequestDeath(vehicleid, killerid);
+public OnVehicleRequestDeath(vehicleid, killerid)
 {
     new Float:health;
 
@@ -49,10 +49,10 @@ IRPC:VehicleDestroyed(playerid, BitStream:bs)
         return 0;
     }
 
-    return OnVehicleDeathRequest(vehicleid, playerid);
+    return OnVehicleRequestDeath(vehicleid, playerid);
 }
 
-forward OnVehicleDeathRequest(vehicleid, killerid);
+forward OnVehicleRequestDeath(vehicleid, killerid);
 public OnVehicleRequestDeath(vehicleid, killerid)
 {
 	new Float:X, Float:Y, Float:Z, Float:health;
@@ -84,10 +84,10 @@ IRPC:VehicleDestroyed(playerid, BitStream:bs)
         return 0;
     }
 
-    return OnVehicleDeathRequest(vehicleid, playerid);
+    return OnVehicleRequestDeath(vehicleid, playerid);
 }
 
-forward OnVehicleDeathRequest(vehicleid, killerid);
+forward OnVehicleRequestDeath(vehicleid, killerid);
 public OnVehicleRequestDeath(vehicleid, killerid)
 {
 	new Float:health, Float:depth, Float:vehicledepth;
