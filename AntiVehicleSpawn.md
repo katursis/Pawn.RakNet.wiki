@@ -108,13 +108,13 @@ stock CA_IsVehicleInWater(vehicleid, &Float:depth, &Float:vehicledepth)
 	new collisions = CA_RayCastMultiLine(x, y, z + 1000.0, x, y, z - 1000.0, retx, rety, retz, retdist, modelids, 10);
 	if(collisions)
 	{
-		for(new i = 0; i < collisions; i++)
+		for(new i = 0, j = 0; i < collisions; i++)
 		{
 			if(modelids[i] == WATER_OBJECT)
 			{
 				depth = INFINITY;
 
-				for(new j = 0; j < collisions; j++)
+				for(j = 0; j < collisions; j++)
 				{
 					if(retz[j] < depth)
 					depth = retz[j];
