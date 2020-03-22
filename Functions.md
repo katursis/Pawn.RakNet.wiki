@@ -94,6 +94,9 @@ BS_WriteString32(BitStream:bs, const str[]);
 ```
 ## Stocks
 ```pawn
+stock BS_PackHealthArmour(health, armour, &healthArmour);
+stock BS_UnpackHealthArmour(healthArmour, &health, &armour);
+
 stock BS_ReadOnFootSync(BitStream:bs, data[PR_OnFootSync], outcoming = false);
 stock BS_ReadInCarSync(BitStream:bs, data[PR_InCarSync], outcoming = false);
 stock BS_ReadTrailerSync(BitStream:bs, data[PR_TrailerSync]);
@@ -113,4 +116,8 @@ stock BS_WriteAimSync(BitStream:bs, data[PR_AimSync]);
 stock BS_WriteBulletSync(BitStream:bs, data[PR_BulletSync]);
 stock BS_WriteSpectatingSync(BitStream:bs, data[PR_SpectatingSync]);
 stock BS_WriteWeaponsUpdate(BitStream:bs, data[PR_WeaponsUpdate]);
+
+// broadcast data to each player that is streamed in playerid client
+stock PR_BroadcastPacket(BitStream:bs, playerid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED);
+stock PR_BroadcastRPC(BitStream:bs, playerid, rpcid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED);
 ```
