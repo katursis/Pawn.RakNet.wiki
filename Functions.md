@@ -1,5 +1,5 @@
 ## Natives
-**playerid == -1 => broadcast**
+**playerid = -1 means broadcast to all players**
 ```pawn
 native PR_SendPacket(BitStream:bs, playerid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED);
 native PR_SendRPC(BitStream:bs, playerid, rpcid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED);
@@ -31,6 +31,36 @@ native BS_WriteValue(BitStream:bs, {PR_ValueType, Float, _}:...);
 native BS_ReadValue(BitStream:bs, {PR_ValueType, Float, _}:...);
 
 native PR_RegHandler(id, const publicname[], PR_HandlerType:type);
+```
+## Stocks
+```pawn
+// broadcast data to each player that is streamed in playerid client
+stock PR_BroadcastPacket(BitStream:bs, playerid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED);
+stock PR_BroadcastRPC(BitStream:bs, playerid, rpcid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED);
+```
+```pawn
+stock BS_ReadOnFootSync(BitStream:bs, data[PR_OnFootSync], outcoming = false);
+stock BS_ReadInCarSync(BitStream:bs, data[PR_InCarSync], outcoming = false);
+stock BS_ReadTrailerSync(BitStream:bs, data[PR_TrailerSync]);
+stock BS_ReadPassengerSync(BitStream:bs, data[PR_PassengerSync]);
+stock BS_ReadUnoccupiedSync(BitStream:bs, data[PR_UnoccupiedSync]);
+stock BS_ReadAimSync(BitStream:bs, data[PR_AimSync]);
+stock BS_ReadBulletSync(BitStream:bs, data[PR_BulletSync]);
+stock BS_ReadSpectatingSync(BitStream:bs, data[PR_SpectatingSync]);
+stock BS_ReadWeaponsUpdate(BitStream:bs, data[PR_WeaponsUpdate]);
+
+stock BS_WriteOnFootSync(BitStream:bs, data[PR_OnFootSync], outcoming = false);
+stock BS_WriteInCarSync(BitStream:bs, data[PR_InCarSync], outcoming = false);
+stock BS_WriteTrailerSync(BitStream:bs, data[PR_TrailerSync]);
+stock BS_WritePassengerSync(BitStream:bs, data[PR_PassengerSync]);
+stock BS_WriteUnoccupiedSync(BitStream:bs, data[PR_UnoccupiedSync]);
+stock BS_WriteAimSync(BitStream:bs, data[PR_AimSync]);
+stock BS_WriteBulletSync(BitStream:bs, data[PR_BulletSync]);
+stock BS_WriteSpectatingSync(BitStream:bs, data[PR_SpectatingSync]);
+stock BS_WriteWeaponsUpdate(BitStream:bs, data[PR_WeaponsUpdate]);
+
+stock BS_PackHealthArmour(health, armour, &healthArmour);
+stock BS_UnpackHealthArmour(healthArmour, &health, &armour);
 ```
 ## Macroses
 ```pawn
@@ -91,33 +121,4 @@ BS_WriteNormQuat(BitStream:bs, const arr[]);
 
 BS_WriteString8(BitStream:bs, const str[]);
 BS_WriteString32(BitStream:bs, const str[]);
-```
-## Stocks
-```pawn
-stock BS_PackHealthArmour(health, armour, &healthArmour);
-stock BS_UnpackHealthArmour(healthArmour, &health, &armour);
-
-stock BS_ReadOnFootSync(BitStream:bs, data[PR_OnFootSync], outcoming = false);
-stock BS_ReadInCarSync(BitStream:bs, data[PR_InCarSync], outcoming = false);
-stock BS_ReadTrailerSync(BitStream:bs, data[PR_TrailerSync]);
-stock BS_ReadPassengerSync(BitStream:bs, data[PR_PassengerSync]);
-stock BS_ReadUnoccupiedSync(BitStream:bs, data[PR_UnoccupiedSync]);
-stock BS_ReadAimSync(BitStream:bs, data[PR_AimSync]);
-stock BS_ReadBulletSync(BitStream:bs, data[PR_BulletSync]);
-stock BS_ReadSpectatingSync(BitStream:bs, data[PR_SpectatingSync]);
-stock BS_ReadWeaponsUpdate(BitStream:bs, data[PR_WeaponsUpdate]);
-
-stock BS_WriteOnFootSync(BitStream:bs, data[PR_OnFootSync], outcoming = false);
-stock BS_WriteInCarSync(BitStream:bs, data[PR_InCarSync], outcoming = false);
-stock BS_WriteTrailerSync(BitStream:bs, data[PR_TrailerSync]);
-stock BS_WritePassengerSync(BitStream:bs, data[PR_PassengerSync]);
-stock BS_WriteUnoccupiedSync(BitStream:bs, data[PR_UnoccupiedSync]);
-stock BS_WriteAimSync(BitStream:bs, data[PR_AimSync]);
-stock BS_WriteBulletSync(BitStream:bs, data[PR_BulletSync]);
-stock BS_WriteSpectatingSync(BitStream:bs, data[PR_SpectatingSync]);
-stock BS_WriteWeaponsUpdate(BitStream:bs, data[PR_WeaponsUpdate]);
-
-// broadcast data to each player that is streamed in playerid client
-stock PR_BroadcastPacket(BitStream:bs, playerid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED);
-stock PR_BroadcastRPC(BitStream:bs, playerid, rpcid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED);
 ```
