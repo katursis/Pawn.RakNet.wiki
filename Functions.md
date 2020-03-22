@@ -1,14 +1,15 @@
 ## Natives
 **playerid == -1 => broadcast**
 ```pawn
-native BS_SendPacket(BitStream:bs, playerid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED);
-native BS_SendRPC(BitStream:bs, playerid, rpcid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED);
+native PR_SendPacket(BitStream:bs, playerid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED);
+native PR_SendRPC(BitStream:bs, playerid, rpcid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED);
 ```
 ```pawn
-native BS_EmulateIncomingPacket(BitStream:bs, playerid);
-native BS_EmulateIncomingRPC(BitStream:bs, playerid, rpcid);
+native PR_EmulateIncomingPacket(BitStream:bs, playerid);
+native PR_EmulateIncomingRPC(BitStream:bs, playerid, rpcid);
 
 native BitStream:BS_New();
+native BitStream:BS_NewCopy(BitStream:bs);
 native BS_Delete(&BitStream:bs);
 
 native BS_Reset(BitStream:bs);
@@ -33,66 +34,63 @@ native PR_RegHandler(id, const publicname[], PR_HandlerType:type);
 ```
 ## Macroses
 ```pawn
-#define BS_ReadInt8(%0,%1) BS_ReadValue(%0,PR_INT8,%1)
-#define BS_ReadInt16(%0,%1) BS_ReadValue(%0,PR_INT16,%1)
-#define BS_ReadInt32(%0,%1) BS_ReadValue(%0,PR_INT32,%1)
-#define BS_ReadUint8(%0,%1) BS_ReadValue(%0,PR_UINT8,%1)
-#define BS_ReadUint16(%0,%1) BS_ReadValue(%0,PR_UINT16,%1)
-#define BS_ReadUint32(%0,%1) BS_ReadValue(%0,PR_UINT32,%1)
-#define BS_ReadFloat(%0,%1) BS_ReadValue(%0,PR_FLOAT,%1)
-#define BS_ReadBool(%0,%1) BS_ReadValue(%0,PR_BOOL,%1)
-#define BS_ReadString(%0,%1,%2) BS_ReadValue(%0,PR_STRING,%1,%2)
+BS_ReadInt8(BitStream:bs, &value);
+BS_ReadInt16(BitStream:bs, &value);
+BS_ReadInt32(BitStream:bs, &value);
+BS_ReadUint8(BitStream:bs, &value);
+BS_ReadUint16(BitStream:bs, &value);
+BS_ReadUint32(BitStream:bs, &value);
+BS_ReadFloat(BitStream:bs, &value);
+BS_ReadBool(BitStream:bs, &value);
+BS_ReadString(BitStream:bs, dest[], size);
 
-#define BS_ReadCompressedInt8(%0,%1) BS_ReadValue(%0,PR_CINT8,%1)
-#define BS_ReadCompressedInt16(%0,%1) BS_ReadValue(%0,PR_CINT16,%1)
-#define BS_ReadCompressedInt32(%0,%1) BS_ReadValue(%0,PR_CINT32,%1)
-#define BS_ReadCompressedUint8(%0,%1) BS_ReadValue(%0,PR_CUINT8,%1)
-#define BS_ReadCompressedUint16(%0,%1) BS_ReadValue(%0,PR_CUINT16,%1)
-#define BS_ReadCompressedUint32(%0,%1) BS_ReadValue(%0,PR_CUINT32,%1)
-#define BS_ReadCompressedFloat(%0,%1) BS_ReadValue(%0,PR_CFLOAT,%1)
-#define BS_ReadCompressedBool(%0,%1) BS_ReadValue(%0,PR_CBOOL,%1)
-#define BS_ReadCompressedString(%0,%1,%2) BS_ReadValue(%0,PR_CSTRING,%1,%2)
+BS_ReadCompressedInt8(BitStream:bs, &value);
+BS_ReadCompressedInt16(BitStream:bs, &value);
+BS_ReadCompressedInt32(BitStream:bs, &value);
+BS_ReadCompressedUint8(BitStream:bs, &value);
+BS_ReadCompressedUint16(BitStream:bs, &value);
+BS_ReadCompressedUint32(BitStream:bs, &value);
+BS_ReadCompressedFloat(BitStream:bs, &value);
+BS_ReadCompressedBool(BitStream:bs, &value);
+BS_ReadCompressedString(BitStream:bs, dest[], size);
 
-#define BS_ReadBits(%0,%1,%2) BS_ReadValue(%0,PR_BITS,%1,%2)
-#define BS_ReadFloat3(%0,%1) BS_ReadValue(%0,PR_FLOAT3,%1)
-#define BS_ReadFloat4(%0,%1) BS_ReadValue(%0,PR_FLOAT4,%1)
-#define BS_ReadVector(%0,%1) BS_ReadValue(%0,PR_VECTOR,%1)
-#define BS_ReadNormQuat(%0,%1) BS_ReadValue(%0,PR_NORM_QUAT,%1)
+BS_ReadBits(BitStream:bs, &value, count);
+BS_ReadFloat3(BitStream:bs, dest[]);
+BS_ReadFloat4(BitStream:bs, dest[]);
+BS_ReadVector(BitStream:bs, dest[]);
+BS_ReadNormQuat(BitStream:bs, dest[]);
 
-#define BS_ReadString8(%0,%1) BS_ReadValue(%0,PR_STRING8,%1)
-#define BS_ReadString32(%0,%1) BS_ReadValue(%0,PR_STRING32,%1)
+BS_ReadString8(BitStream:bs, dest[]);
+BS_ReadString32(BitStream:bs, dest[]);
 
-#define BS_WriteInt8(%0,%1) BS_WriteValue(%0,PR_INT8,%1)
-#define BS_WriteInt16(%0,%1) BS_WriteValue(%0,PR_INT16,%1)
-#define BS_WriteInt32(%0,%1) BS_WriteValue(%0,PR_INT32,%1)
-#define BS_WriteUint8(%0,%1) BS_WriteValue(%0,PR_UINT8,%1)
-#define BS_WriteUint16(%0,%1) BS_WriteValue(%0,PR_UINT16,%1)
-#define BS_WriteUint32(%0,%1) BS_WriteValue(%0,PR_UINT32,%1)
-#define BS_WriteFloat(%0,%1) BS_WriteValue(%0,PR_FLOAT,%1)
-#define BS_WriteBool(%0,%1) BS_WriteValue(%0,PR_BOOL,%1)
-#define BS_WriteString(%0,%1) BS_WriteValue(%0,PR_STRING,%1)
+BS_WriteInt8(BitStream:bs, value);
+BS_WriteInt16(BitStream:bs, value);
+BS_WriteInt32(BitStream:bs, value);
+BS_WriteUint8(BitStream:bs, value);
+BS_WriteUint16(BitStream:bs, value);
+BS_WriteUint32(BitStream:bs, value);
+BS_WriteFloat(BitStream:bs, value);
+BS_WriteBool(BitStream:bs, value);
+BS_WriteString(BitStream:bs, const str[]);
 
-#define BS_WriteCompressedInt8(%0,%1) BS_WriteValue(%0,PR_CINT8,%1)
-#define BS_WriteCompressedInt16(%0,%1) BS_WriteValue(%0,PR_CINT16,%1)
-#define BS_WriteCompressedInt32(%0,%1) BS_WriteValue(%0,PR_CINT32,%1)
-#define BS_WriteCompressedUint8(%0,%1) BS_WriteValue(%0,PR_CUINT8,%1)
-#define BS_WriteCompressedUint16(%0,%1) BS_WriteValue(%0,PR_CUINT16,%1)
-#define BS_WriteCompressedUint32(%0,%1) BS_WriteValue(%0,PR_CUINT32,%1)
-#define BS_WriteCompressedFloat(%0,%1) BS_WriteValue(%0,PR_CFLOAT,%1)
-#define BS_WriteCompressedBool(%0,%1) BS_WriteValue(%0,PR_CBOOL,%1)
-#define BS_WriteCompressedString(%0,%1) BS_WriteValue(%0,PR_CSTRING,%1)
+BS_WriteCompressedInt8(BitStream:bs, value);
+BS_WriteCompressedInt16(BitStream:bs, value);
+BS_WriteCompressedInt32(BitStream:bs, value);
+BS_WriteCompressedUint8(BitStream:bs, value);
+BS_WriteCompressedUint16(BitStream:bs, value);
+BS_WriteCompressedUint32(BitStream:bs, value);
+BS_WriteCompressedFloat(BitStream:bs, value);
+BS_WriteCompressedBool(BitStream:bs, value);
+BS_WriteCompressedString(BitStream:bs, const str[]);
 
-#define BS_WriteBits(%0,%1,%2) BS_WriteValue(%0,PR_BITS,%1,%2)
-#define BS_WriteFloat3(%0,%1) BS_WriteValue(%0,PR_FLOAT3,%1)
-#define BS_WriteFloat4(%0,%1) BS_WriteValue(%0,PR_FLOAT4,%1)
-#define BS_WriteVector(%0,%1) BS_WriteValue(%0,PR_VECTOR,%1)
-#define BS_WriteNormQuat(%0,%1) BS_WriteValue(%0,PR_NORM_QUAT,%1)
+BS_WriteBits(BitStream:bs, value, count);
+BS_WriteFloat3(BitStream:bs, const arr[]);
+BS_WriteFloat4(BitStream:bs, const arr[]);
+BS_WriteVector(BitStream:bs, const arr[]);
+BS_WriteNormQuat(BitStream:bs, const arr[]);
 
-#define BS_WriteString8(%0,%1) BS_WriteValue(%0,PR_STRING8,%1)
-#define BS_WriteString32(%0,%1) BS_WriteValue(%0,PR_STRING32,%1)
-
-#define PR_EXPAND_ARR3(%0) %0[0],%0[1],%0[2]
-#define PR_EXPAND_ARR4(%0) %0[0],%0[1],%0[2],%0[3]
+BS_WriteString8(BitStream:bs, const str[]);
+BS_WriteString32(BitStream:bs, const str[]);
 ```
 ## Stocks
 ```pawn
