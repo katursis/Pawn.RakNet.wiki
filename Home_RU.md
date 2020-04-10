@@ -23,10 +23,11 @@
     ```
 ## Конфигурация (pawnraknet.cfg)
 **Значения в круглых скобках являются значениями по умолчанию**
-* InterceptIncomingRPC (**true**)
 * InterceptIncomingPacket (**true**)
-* InterceptOutcomingRPC (**true**)
+* InterceptIncomingRPC (**true**)
 * InterceptOutcomingPacket (**true**)
+* InterceptOutcomingRPC (**true**)
+* InterceptIncomingRawPacket (**true**)
 * UseCaching (**false**)
 
 ## Компиляция
