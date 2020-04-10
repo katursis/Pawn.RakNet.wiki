@@ -7,8 +7,12 @@ forward OnIncomingRPC(playerid, rpcid, BitStream:bs);
 forward OnOutcomingPacket(playerid, packetid, BitStream:bs); 
 forward OnOutcomingRPC(playerid, rpcid, BitStream:bs);
 ```
+```pawn    
+forward OnIncomingRawPacket(playerid, packetid, BitStream:bs);
+```
 **Also available zcmd-style handlers**
-* IRPC (IncomingRPC alias)
-* ORPC (OutcomingRPC alias)
 * IPacket (IncomingPacket alias)
+* IRPC (IncomingRPC alias)
 * OPacket (OutcomingPacket alias)
+* ORPC (OutcomingRPC alias)
+* IRawPacket (IncomingRawPacket alias)
