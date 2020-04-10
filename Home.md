@@ -23,10 +23,11 @@ Plugin for **SA:MP** server that allows you to work with RakNet in Pawn
     ```
 ## Configuration (pawnraknet.cfg)
 **The values in parentheses are default values**
-* InterceptIncomingRPC (**true**)
 * InterceptIncomingPacket (**true**)
-* InterceptOutcomingRPC (**true**)
+* InterceptIncomingRPC (**true**)
 * InterceptOutcomingPacket (**true**)
+* InterceptOutcomingRPC (**true**)
+* InterceptIncomingRawPacket (**true**)
 * UseCaching (**false**)
 
 ## Compilation
