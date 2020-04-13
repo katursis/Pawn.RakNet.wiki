@@ -1,6 +1,10 @@
 #### by [Михаил Иванович](https://vk.com/franzesco) & [Альберт Миронов](https://vk.com/dataflex)
 
 ```pawn
+#if !defined IsNaN
+    #define IsNaN(%0) ((%0) != (%0))
+#endif
+
 const UNOCCUPIED_SYNC = 209;
 
 IPacket:UNOCCUPIED_SYNC(playerid, BitStream:bs)
@@ -10,7 +14,22 @@ IPacket:UNOCCUPIED_SYNC(playerid, BitStream:bs)
     BS_IgnoreBits(bs, 8); // ignore packetid (byte)
     BS_ReadUnoccupiedSync(bs, unoccupiedData);
  
-    if ((floatabs(unoccupiedData[PR_roll][0]) > 1.0) ||
+    if (IsNaN(unoccupiedData[PR_roll][0]) ||
+        IsNaN(unoccupiedData[PR_roll][1]) ||
+        IsNaN(unoccupiedData[PR_roll][2]) ||
+        IsNaN(unoccupiedData[PR_direction][0]) ||
+        IsNaN(unoccupiedData[PR_direction][1]) ||
+        IsNaN(unoccupiedData[PR_direction][2]) ||
+        IsNaN(unoccupiedData[PR_position][0]) ||
+        IsNaN(unoccupiedData[PR_position][1]) ||
+        IsNaN(unoccupiedData[PR_position][2]) ||
+        IsNaN(unoccupiedData[PR_angularVelocity][0]) ||
+        IsNaN(unoccupiedData[PR_angularVelocity][1]) ||
+        IsNaN(unoccupiedData[PR_angularVelocity][2]) ||
+        IsNaN(unoccupiedData[PR_velocity][0]) ||
+        IsNaN(unoccupiedData[PR_velocity][1]) ||
+        IsNaN(unoccupiedData[PR_velocity][2]) ||
+        (floatabs(unoccupiedData[PR_roll][0]) > 1.0) ||
         (floatabs(unoccupiedData[PR_roll][1]) > 1.0) ||
         (floatabs(unoccupiedData[PR_roll][2]) > 1.0) ||
         (floatabs(unoccupiedData[PR_direction][0]) > 1.0) ||
