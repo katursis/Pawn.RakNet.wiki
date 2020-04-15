@@ -1,5 +1,3 @@
-#### by [Михаил Иванович](https://vk.com/franzesco) & [Альберт Миронов](https://vk.com/dataflex)
-
 ```pawn
 #if !defined IsNaN
     #define IsNaN(%0) ((%0) != (%0))
