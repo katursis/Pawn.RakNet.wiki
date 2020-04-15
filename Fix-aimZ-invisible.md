@@ -1,5 +1,3 @@
-#### by [povargek](https://github.com/povargek)
-
 ## Variant 1: ignoring bad packet
 ```pawn
 const AIM_SYNC = 203;
