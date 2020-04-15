@@ -1,5 +1,3 @@
-#### by [f0Re3t](https://vk.com/f0rbka) & [Nexius](https://vk.com/inexius)
-
 ```pawn
 const UNOCCUPIED_SYNC = 209;
 
