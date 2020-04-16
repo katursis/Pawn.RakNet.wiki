@@ -1,0 +1,1 @@
+[Fix "Quantum" crasher](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-%22Quantum%22-crasher)
