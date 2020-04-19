@@ -28,7 +28,7 @@
 * InterceptOutcomingPacket (**true**)
 * InterceptOutcomingRPC (**true**)
 * InterceptIncomingRawPacket (**true**)
-* UseCaching (**false**)
+* UseCaching (**false**) **[несовместимо с YSI]**
 
 ## Компиляция
 * Windows
