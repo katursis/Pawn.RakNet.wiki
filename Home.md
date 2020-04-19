@@ -28,7 +28,7 @@ Plugin for **SA:MP** server that allows you to work with RakNet in Pawn
 * InterceptOutcomingPacket (**true**)
 * InterceptOutcomingRPC (**true**)
 * InterceptIncomingRawPacket (**true**)
-* UseCaching (**false**)
+* UseCaching (**false**) **[incompatible with YSI includes]**
 
 ## Compilation
 * Windows
