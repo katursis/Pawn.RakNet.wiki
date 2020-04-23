@@ -1,6 +1,7 @@
 ```pawn
 const ID_RPC = 20;
-const RPC_Chat = 101; 
+const RPC_Chat = 101;
+
 IRawPacket:ID_RPC(playerid, BitStream:bs)
 {
     new rpcid, numberOfBitsOfData;
