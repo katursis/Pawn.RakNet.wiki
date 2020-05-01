@@ -1,0 +1,1 @@
+[Redirect](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-Enter-crasher)
