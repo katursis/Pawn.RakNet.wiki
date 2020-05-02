@@ -7,3 +7,4 @@
 * [BulletSync (packetid: 206)](https://github.com/urShadow/Pawn.RakNet/wiki/BulletSync)
 * [SpectatingSync (packetid: 212)](https://github.com/urShadow/Pawn.RakNet/wiki/SpectatingSync)
 * [WeaponsUpdate (packetid: 204)](https://github.com/urShadow/Pawn.RakNet/wiki/WeaponsUpdate)
+* [StatsUpdate (packetid: 205)](https://github.com/urShadow/Pawn.RakNet/wiki/StatsUpdate)
