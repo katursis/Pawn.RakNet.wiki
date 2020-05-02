@@ -28,7 +28,7 @@ Called every time a player updates his state in vehicle as a driver.
 | `PR_FLOAT` | trainSpeed | Additional data (see the note below) |
 
 **Note:**  
-The additional data which is stored in `trainSpeed` is the train speed for trains, bike incline for bikes etc.
+The additional data which is stored in `trainSpeed` is the train speed for trains, bike incline for bikes and supposedly hydra thrust angle.
 
 **Related SA-MP callbacks:**
 * OnPlayerUpdate (when player state is PLAYER_STATE_DRIVER)
