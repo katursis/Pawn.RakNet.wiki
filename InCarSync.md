@@ -25,7 +25,10 @@ Called every time a player updates his state in vehicle as a driver.
 | `PR_UINT8` | sirenState | Vehicle siren state |
 | `PR_UINT8` | landingGearState | Plane's landing gear state (for Hydra and similar vehicles). It's also used by vehicles like forklift to sync the state of the forks |
 | `PR_UINT16` | trailerId | The ID of the trailer attached to this vehicle (0 if none) |
-| `PR_FLOAT` | trainSpeed | Train speed (trains special) |
+| `PR_FLOAT` | trainSpeed | Additional data (see the note below) |
+
+**Note:**  
+The additional data which is stored in `trainSpeed` is the train speed for trains, bike incline for bikes etc.
 
 **Related SA-MP callbacks:**
 * OnPlayerUpdate (when player state is PLAYER_STATE_DRIVER)
