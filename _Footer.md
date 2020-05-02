@@ -1,0 +1,1 @@
+* Refer to [BrunoBM16's RPC and Packet lists](https://github.com/BrunoBM16/samp-packet-list/wiki)
