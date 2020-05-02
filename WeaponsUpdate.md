@@ -17,7 +17,7 @@ Called only when a player actually updates his weapon/ammo in any of the slots.
 | `PR_UINT16` | slotWeaponAmmo | The ammo in the specified slot |
 
 **Note:**  
-`slotId`, `slotWeaponId` and `slotWeaponAmmo` are duplicated 13 times (by the number of weapon slots), with slotId value from 0 to 12.
+`slotId`, `slotWeaponId` and `slotWeaponAmmo` are duplicated 13 times (by the number of weapon slots), with `slotId` value from 0 to 12.
 
 **Related SA-MP callbacks:**
 * None (but the data can be received indefinitely using GetPlayerWeaponData, GetPlayerTargetPlayer and GetPlayerTargetActor)
