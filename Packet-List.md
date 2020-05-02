@@ -8,3 +8,4 @@
 * [SpectatingSync (packetid: 212)](https://github.com/urShadow/Pawn.RakNet/wiki/SpectatingSync)
 * [WeaponsUpdate (packetid: 204)](https://github.com/urShadow/Pawn.RakNet/wiki/WeaponsUpdate)
 * [StatsUpdate (packetid: 205)](https://github.com/urShadow/Pawn.RakNet/wiki/StatsUpdate)
+* [RconCommand (packetid: 201)](https://github.com/urShadow/Pawn.RakNet/wiki/RconCommand)
