@@ -13,7 +13,7 @@ Called when a command is sent via the in-game "/rcon command".
 | `PR_STRING32` | command | A string containing the command that was typed, as well as any passed parameters |
 
 **Related SA-MP callbacks:**
-* OnRconCommand (when it is in-game command) or OnRconLoginAttempt (when the player is not logged in as RCON admin and typed '/rcon login')
+* OnRconCommand (in-game command) or OnRconLoginAttempt (when the player is not logged in as RCON admin and typed '/rcon login')
 
 **Example (as incoming packet):**
 ```pawn
