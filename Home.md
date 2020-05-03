@@ -1,10 +1,10 @@
 Language: **English** | [Русский](https://github.com/urShadow/Pawn.RakNet/wiki/Home_RU)
 # Pawn.RakNet
-Plugin for **SA:MP** server that allows you to work with RakNet in Pawn
+Plugin for **SA:MP** server that allows you to analyze RakNet traffic
 ## Main features
-* Intercept and modify incoming/outcoming packets
-* Send packets to player
-* Emulate packets from player
+* Capture, modify, and stop processing incoming/outcoming packets and RPCs
+* Send packets and RPCs to player
+* Emulate packets and RPCs from player
 ## Download
 * [Pawn.RakNet](https://github.com/urShadow/Pawn.RakNet/releases)
 ## Installing
