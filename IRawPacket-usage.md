@@ -19,7 +19,7 @@ IRawPacket:ID_RPC(playerid, BitStream:bs)
         new chatMessage[256];
 
         BS_ReadValue(bs,
-            PR_STRING8, chatMessage, sizeof(chatMessage) - 1
+            PR_STRING8, chatMessage, sizeof(chatMessage)
         );
 
         printf("[chat] playerid=%d: %s", playerid, chatMessage);
