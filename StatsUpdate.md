@@ -11,7 +11,7 @@ Called regularly, about once per second.
 |----------|----------|----------|
 | `PR_UINT8` | packetId | The ID of the packet |
 | `PR_INT32` | money | The amount of money of a player |
-| `PR_INT32` | drunkLevel | The player's level of drunkenness |
+| `PR_INT32` | drunkLevel | The player's drunk level |
 
 **Related SA-MP callbacks:**
 * None (but the data can be received indefinitely using GetPlayerMoney and GetPlayerDrunkLevel)
