@@ -1,1 +1,1 @@
-[Redirect](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-Enter-crasher)
+[Redirect](https://github.com/urShadow/Pawn.RakNet/wiki/Additional-unoccupied-sync-validity-checks)
