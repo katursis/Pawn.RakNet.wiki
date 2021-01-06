@@ -16,6 +16,7 @@
         * [WeaponsUpdate](https://github.com/urShadow/Pawn.RakNet/wiki/WeaponsUpdate)
         * [StatsUpdate](https://github.com/urShadow/Pawn.RakNet/wiki/StatsUpdate)
         * [RconCommand](https://github.com/urShadow/Pawn.RakNet/wiki/RconCommand)
+        * [MarkersSync](https://github.com/urShadow/Pawn.RakNet/wiki/MarkersSync)
 * **[Examples](https://github.com/urShadow/Pawn.RakNet/wiki/Examples)**
     * [Fix surfing invisible](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-surfing-invisible)
     * [Fix aimZ invisible](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-aimZ-invisible)
