@@ -4,7 +4,7 @@
 Incoming/Outcoming
 
 **Description:**  
-Called only when a player actually updates his weapon/ammo in **any** of the slots.
+Called only when a player actually updates his weapon/ammo in **any** of the slots (including the one in which the player is holding a weapon).
 
 **Parameters (for incoming packet):**
 | Value type | Parameter | Short description |
