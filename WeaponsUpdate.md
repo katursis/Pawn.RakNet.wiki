@@ -29,7 +29,7 @@ const WEAPONS_UPDATE_SYNC = 204;
 IPacket:WEAPONS_UPDATE_SYNC(playerid, BitStream:bs)
 {
     new weaponsUpdate[PR_WeaponsUpdate];
-    
+
     BS_IgnoreBits(bs, 8);
     BS_ReadWeaponsUpdate(bs, weaponsUpdate);
 
