@@ -28,7 +28,7 @@ const AIM_SYNC = 203;
 IPacket:AIM_SYNC(playerid, BitStream:bs)
 {
     new aimData[PR_AimSync];
-    
+
     BS_IgnoreBits(bs, 8);
     BS_ReadAimSync(bs, aimData);
 
