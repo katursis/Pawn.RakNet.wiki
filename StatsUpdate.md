@@ -23,7 +23,7 @@ const STATS_UPDATE_SYNC = 205;
 IPacket:STATS_UPDATE_SYNC(playerid, BitStream:bs)
 {
     new statsUpdate[PR_StatsUpdate];
-    
+
     BS_IgnoreBits(bs, 8);
     BS_ReadStatsUpdate(bs, statsUpdate);
 
