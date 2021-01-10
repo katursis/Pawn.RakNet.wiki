@@ -22,7 +22,7 @@ const RCON_COMMAND_SYNC = 201;
 IPacket:RCON_COMMAND_SYNC(playerid, BitStream:bs)
 {
     new rconCommand[PR_RconCommand];
-    
+
     BS_IgnoreBits(bs, 8);
     BS_ReadRconCommand(bs, rconCommand);
 
