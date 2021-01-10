@@ -25,7 +25,7 @@ const SPECTATING_SYNC = 212;
 IPacket:SPECTATING_SYNC(playerid, BitStream:bs)
 {
     new spectatingData[PR_SpectatingSync];
-    
+
     BS_IgnoreBits(bs, 8);
     BS_ReadSpectatingSync(bs, spectatingData);
 
