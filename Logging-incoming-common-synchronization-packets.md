@@ -8,6 +8,8 @@ const AIM_SYNC = 203;
 const BULLET_SYNC = 206;
 const SPECTATING_SYNC = 212;
 const WEAPONS_UPDATE_SYNC = 204;
+const STATS_UPDATE_SYNC = 205;
+const RCON_COMMAND_SYNC = 201;
 
 IPacket:PLAYER_SYNC(playerid, BitStream:bs)
 {
@@ -179,7 +181,7 @@ IPacket:UNOCCUPIED_SYNC(playerid, BitStream:bs)
 IPacket:AIM_SYNC(playerid, BitStream:bs)
 {
     new aimData[PR_AimSync];
-    
+
     BS_IgnoreBits(bs, 8);
     BS_ReadAimSync(bs, aimData);
 
@@ -232,7 +234,7 @@ IPacket:BULLET_SYNC(playerid, BitStream:bs)
 IPacket:SPECTATING_SYNC(playerid, BitStream:bs)
 {
     new spectatingData[PR_SpectatingSync];
-    
+
     BS_IgnoreBits(bs, 8);
     BS_ReadSpectatingSync(bs, spectatingData);
 
@@ -253,7 +255,7 @@ IPacket:SPECTATING_SYNC(playerid, BitStream:bs)
 IPacket:WEAPONS_UPDATE_SYNC(playerid, BitStream:bs)
 {
     new weaponsUpdate[PR_WeaponsUpdate];
-    
+
     BS_IgnoreBits(bs, 8);
     BS_ReadWeaponsUpdate(bs, weaponsUpdate);
 
@@ -288,6 +290,39 @@ IPacket:WEAPONS_UPDATE_SYNC(playerid, BitStream:bs)
         weaponsUpdate[PR_slotWeaponAmmo][10],
         weaponsUpdate[PR_slotWeaponAmmo][11],
         weaponsUpdate[PR_slotWeaponAmmo][12]
+    );
+
+    return 1;
+}
+
+IPacket:STATS_UPDATE_SYNC(playerid, BitStream:bs)
+{
+    new statsUpdate[PR_StatsUpdate];
+
+    BS_IgnoreBits(bs, 8);
+    BS_ReadStatsUpdate(bs, statsUpdate);
+
+    printf(
+        "STATS_UPDATE_SYNC[%d]:\nmoney %d \ndrunkLevel %d",
+        playerid,
+        statsUpdate[PR_money],
+        statsUpdate[PR_drunkLevel]
+    );
+
+    return 1;
+}
+
+IPacket:RCON_COMMAND_SYNC(playerid, BitStream:bs)
+{
+    new rconCommand[PR_RconCommand];
+
+    BS_IgnoreBits(bs, 8);
+    BS_ReadRconCommand(bs, rconCommand);
+
+    printf(
+        "RCON_COMMAND_SYNC[%d]:\ncommand %s",
+        playerid,
+        rconCommand[PR_command]
     );
 
     return 1;
