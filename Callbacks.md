@@ -16,3 +16,5 @@ forward OnIncomingRawPacket(playerid, packetid, BitStream:bs);
 * OPacket (OutcomingPacket alias)
 * ORPC (OutcomingRPC alias)
 * IRawPacket (IncomingRawPacket alias)
+
+Handlers are called after the general publics (e.g. any IPacket handlers will be called after OnIncomingPacket etc.)
