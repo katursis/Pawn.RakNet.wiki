@@ -67,7 +67,8 @@ public OnVehicleRequestDeath(vehicleid, killerid)
     MapAndreas_FindZ_For2DCoord(X, Y, Z);
     GetVehicleHealth(vehicleid, health);
 
-    if(health >= 250.0 && Z != 0.0 && // If car above the water MapAndreas return a height 0.0
+    if(health >= 250.0 &&
+    Z != 0.0 && // If car above the water MapAndreas return a height 0.0
     !IsVehicleUpsideDown(vehicleid))
     {
         return 0;
