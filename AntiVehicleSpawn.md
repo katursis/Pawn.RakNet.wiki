@@ -4,6 +4,13 @@
 ```pawn
 new VehicleDestroyed = 136;
 
+stock IsVehicleUpsideDown(vehicleid)
+{
+    new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
+    GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
+    return (floatabs(atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))) > 90.0);
+}
+
 IRPC:VehicleDestroyed(playerid, BitStream:bs)
 {
     new vehicleid;
@@ -32,6 +39,11 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 
     return 1;
 }
+```
+
+## Variant 2: checks if a vehicle is not in water (MapAndreas required)
+```pawn
+new VehicleDestroyed = 136;
 
 stock IsVehicleUpsideDown(vehicleid)
 {
@@ -39,11 +51,6 @@ stock IsVehicleUpsideDown(vehicleid)
     GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
     return (floatabs(atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))) > 90.0);
 }
-```
-
-## Variant 2: checks if a vehicle is not in water (MapAndreas required)
-```pawn
-new VehicleDestroyed = 136;
 
 IRPC:VehicleDestroyed(playerid, BitStream:bs)
 {
@@ -76,6 +83,11 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 
     return 1;
 }
+```
+
+## Variant 3: checks if a vehicle is not in water (ColAndreas required)
+```pawn
+new VehicleDestroyed = 136;
 
 stock IsVehicleUpsideDown(vehicleid)
 {
@@ -83,11 +95,6 @@ stock IsVehicleUpsideDown(vehicleid)
     GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
     return (floatabs(atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))) > 90.0);
 }
-```
-
-## Variant 3: checks if a vehicle is not in water (ColAndreas required)
-```pawn
-new VehicleDestroyed = 136;
 
 IRPC:VehicleDestroyed(playerid, BitStream:bs)
 {
@@ -118,12 +125,5 @@ public OnVehicleRequestDeath(vehicleid, killerid)
     }
 
     return 1;
-}
-
-stock IsVehicleUpsideDown(vehicleid)
-{
-    new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
-    GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
-    return (floatabs(atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))) > 90.0);
 }
 ```
