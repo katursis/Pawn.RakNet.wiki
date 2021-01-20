@@ -25,12 +25,19 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 
     GetVehicleHealth(vehicleid, health);
 
-    if (health >= 250.0)
+    if (health >= 250.0 && !IsVehicleUpsideDown(vehicleid))
     {
         return 0;
     }
 
     return 1;
+}
+
+stock IsVehicleUpsideDown(vehicleid)
+{
+	new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
+	GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
+	return (floatabs(atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))) > 90.0);
 }
 ```
 
@@ -59,13 +66,21 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 	GetVehiclePos(vehicleid, X, Y, Z);
 	MapAndreas_FindZ_For2DCoord(X, Y, Z);
 	GetVehicleHealth(vehicleid, health);
-	
-	if(health >= 250.0 && Z != 0.0) // If car above the water MapAndreas return a height 0.0
+
+	if(health >= 250.0 && Z != 0.0 && // If car above the water MapAndreas return a height 0.0
+	!IsVehicleUpsideDown(vehicleid))
 	{
 		return 0;
 	}
-	
+
 	return 1;
+}
+
+stock IsVehicleUpsideDown(vehicleid)
+{
+	new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
+	GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
+	return (floatabs(atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))) > 90.0);
 }
 ```
 
@@ -92,12 +107,21 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 {
 	new Float:health, Float:depth, Float:vehicledepth;
 	GetVehicleHealth(vehicleid, health);
-	
-	if(health >= 250.0 && !CA_IsVehicleInWater(vehicleid, depth, vehicledepth))
+
+	if(health >= 250.0 &&
+	!CA_IsVehicleInWater(vehicleid, depth, vehicledepth) &&
+	!IsVehicleUpsideDown(vehicleid))
 	{
 		return 0;
 	}
-	
+
 	return 1;
+}
+
+stock IsVehicleUpsideDown(vehicleid)
+{
+	new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
+	GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
+	return (floatabs(atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))) > 90.0);
 }
 ```
