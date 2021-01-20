@@ -63,6 +63,7 @@ forward OnVehicleRequestDeath(vehicleid, killerid);
 public OnVehicleRequestDeath(vehicleid, killerid)
 {
     new Float:X, Float:Y, Float:Z, Float:health;
+
     GetVehiclePos(vehicleid, X, Y, Z);
     MapAndreas_FindZ_For2DCoord(X, Y, Z);
     GetVehicleHealth(vehicleid, health);
@@ -106,6 +107,7 @@ forward OnVehicleRequestDeath(vehicleid, killerid);
 public OnVehicleRequestDeath(vehicleid, killerid)
 {
     new Float:health, Float:depth, Float:vehicledepth;
+
     GetVehicleHealth(vehicleid, health);
 
     if(health >= 250.0 &&
