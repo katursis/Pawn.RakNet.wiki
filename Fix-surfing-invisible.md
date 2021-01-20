@@ -46,7 +46,9 @@ public OnIncomingPacket(playerid, packetid, BitStream:bs)
                 (floatabs(onFootData[PR_surfingOffsets][1]) >= 50.0) ||
                 (floatabs(onFootData[PR_surfingOffsets][2]) >= 50.0)
             ) {
-                onFootData[PR_surfingOffsets][0] = onFootData[PR_surfingOffsets][1] = onFootData[PR_surfingOffsets][2] = 0.0;
+                onFootData[PR_surfingOffsets][0] =
+                onFootData[PR_surfingOffsets][1] =
+                onFootData[PR_surfingOffsets][2] = 0.0;
 
                 BS_SetWriteOffset(bs, 8);
                 BS_WriteOnFootSync(bs, onFootData); // rewrite
