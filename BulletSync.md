@@ -13,7 +13,7 @@ It won't be called if you fired in vehicle as driver or if you are looking behin
 | Value type | Parameter | Short description |
 |----------|----------|----------|
 | `PR_UINT8` | packetId | The ID of the packet |
-| `PR_UINT8` | hitType | The [type](https://wiki.sa-mp.com/wiki/Bullet_Hit_Types) of thing the shot hit |
+| `PR_UINT8` | hitType | The [type](https://open.mp/docs/scripting/resources/bullethittypes) of thing the shot hit |
 | `PR_UINT16` | hitId | The ID of the player, vehicle or object that was hit |
 | `PR_FLOAT3` | origin | The position of where the bullet originated from on the X, Y and Z axes |
 | `PR_FLOAT3` | hitPos | The position of where the bullet hit on the X, Y and Z axes |
