@@ -10,7 +10,10 @@ stock IsVehicleUpsideDown(vehicleid)
     GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
     return (
         floatabs(
-            atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))
+            atan2(
+                2 * ((quat_y * quat_z) + (quat_w * quat_x)),
+                (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z)
+            )
         ) > 90.0
     );
 }
@@ -55,7 +58,10 @@ stock IsVehicleUpsideDown(vehicleid)
     GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
     return (
         floatabs(
-            atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))
+            atan2(
+                2 * ((quat_y * quat_z) + (quat_w * quat_x)),
+                (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z)
+            )
         ) > 90.0
     );
 }
@@ -103,7 +109,10 @@ stock IsVehicleUpsideDown(vehicleid)
     GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
     return (
         floatabs(
-            atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))
+            atan2(
+                2 * ((quat_y * quat_z) + (quat_w * quat_x)),
+                (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z)
+            )
         ) > 90.0
     );
 }
