@@ -8,7 +8,11 @@ stock IsVehicleUpsideDown(vehicleid)
 {
     new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
     GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
-    return (floatabs(atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))) > 90.0);
+    return (
+        floatabs(
+            atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))
+        ) > 90.0
+    );
 }
 
 IRPC:VehicleDestroyed(playerid, BitStream:bs)
@@ -49,7 +53,11 @@ stock IsVehicleUpsideDown(vehicleid)
 {
     new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
     GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
-    return (floatabs(atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))) > 90.0);
+    return (
+        floatabs(
+            atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))
+        ) > 90.0
+    );
 }
 
 IRPC:VehicleDestroyed(playerid, BitStream:bs)
@@ -93,7 +101,11 @@ stock IsVehicleUpsideDown(vehicleid)
 {
     new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
     GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
-    return (floatabs(atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))) > 90.0);
+    return (
+        floatabs(
+            atan2(2 * ((quat_y * quat_z) + (quat_w * quat_x)), (quat_w * quat_w) - (quat_x * quat_x) - (quat_y * quat_y) + (quat_z * quat_z))
+        ) > 90.0
+    );
 }
 
 IRPC:VehicleDestroyed(playerid, BitStream:bs)
