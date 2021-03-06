@@ -41,7 +41,7 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 }
 ```
 
-## Variant 2: checks if a vehicle is not in water (MapAndreas required)
+## Variant 2: check if a vehicle is not in water (MapAndreas required)
 ```pawn
 new VehicleDestroyed = 136;
 
@@ -85,7 +85,7 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 }
 ```
 
-## Variant 3: checks if a vehicle is not in water (ColAndreas required)
+## Variant 3: check if a vehicle is not in water (ColAndreas required)
 ```pawn
 new VehicleDestroyed = 136;
 
