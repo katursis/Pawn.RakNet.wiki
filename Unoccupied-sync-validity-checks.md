@@ -1,4 +1,4 @@
-## Fix for quantum, bottle and other crashers or hacks which make vehicle invisible
+## Fix for crashers or hacks which make unoccupied vehicle invisible
 ```pawn
 #if !defined IsNaN
     #define IsNaN(%0) ((%0) != (%0))
