@@ -23,6 +23,5 @@
     * [Send bullet data](https://github.com/urShadow/Pawn.RakNet/wiki/Send-bullet-data)
     * [SetPlayerDisableKeysSync](https://github.com/urShadow/Pawn.RakNet/wiki/SetPlayerDisableKeysSync)
     * [AntiVehicleSpawn](https://github.com/urShadow/Pawn.RakNet/wiki/AntiVehicleSpawn)
-    * [Fix Quantum crasher](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-Quantum-crasher)
-    * [Additional unoccupied sync validity checks](https://github.com/urShadow/Pawn.RakNet/wiki/Additional-unoccupied-sync-validity-checks)
+    * [Unoccupied sync validity checks](https://github.com/urShadow/Pawn.RakNet/wiki/Unoccupied-sync-validity-checks)
     * [IRawPacket usage](https://github.com/urShadow/Pawn.RakNet/wiki/IRawPacket-usage)
