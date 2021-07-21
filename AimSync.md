@@ -14,7 +14,7 @@ Called when a player is aiming or about once per second if not.
 | `PR_FLOAT3` | camFrontVec | The current direction of player's aiming on the X, Y and Z axes |
 | `PR_FLOAT3` | camPos | The position of player's camera on the X, Y and Z axes |
 | `PR_FLOAT` | aimZ | Up/down character aiming |
-| `PR_BITS` (2) | weaponState | The [state](https://open.mp/docs/scripting/resources/weaponstates) of player's weapon |
+| `PR_BITS` (2) | weaponState | The [state](http://team.sa-mp.com/wiki/Weapon_States.html) of player's weapon |
 | `PR_BITS` (6) | camZoom | The game camera zoom level |
 | `PR_UINT8` | aspectRatio | The aspect ratio of player's camera |
 
