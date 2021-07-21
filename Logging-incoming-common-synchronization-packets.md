@@ -19,7 +19,7 @@ IPacket:PLAYER_SYNC(playerid, BitStream:bs)
     BS_ReadOnFootSync(bs, onFootData);
 
     printf(
-        "PLAYER_SYNC[%d]:\nlrKey %d \nudKey %d \nkeys %d \nposition: %.2f %.2f %.2f \nquaternion %.2f %.2f %.2f %.2f \nhealth %d \narmour %d \nadditionalKey %d \nweaponId %d \nspecialAction %d \nvelocity %.2f %.2f %.2f \nsurfingOffsets %.2f %.2f %.2f \nsurfingVehicleId %d \nanimationId %d \nanimationFlags %d",
+        "PLAYER_SYNC[%d]:\nlrKey %d \nudKey %d \nkeys %d \nposition %.2f %.2f %.2f \nquaternion %.2f %.2f %.2f %.2f \nhealth %d \narmour %d \nadditionalKey %d \nweaponId %d \nspecialAction %d \nvelocity %.2f %.2f %.2f \nsurfingOffsets %.2f %.2f %.2f \nsurfingVehicleId %d \nanimationId %d \nanimationFlags %d",
         playerid,
         onFootData[PR_lrKey],
         onFootData[PR_udKey],
@@ -239,7 +239,7 @@ IPacket:SPECTATING_SYNC(playerid, BitStream:bs)
     BS_ReadSpectatingSync(bs, spectatingData);
 
     printf(
-        "SPECTATING_SYNC[%d]:\nlrKey %d \nudKey %d \nkeys %d \nposition: %.2f %.2f %.2f",
+        "SPECTATING_SYNC[%d]:\nlrKey %d \nudKey %d \nkeys %d \nposition %.2f %.2f %.2f",
         playerid,
         spectatingData[PR_lrKey],
         spectatingData[PR_udKey],
