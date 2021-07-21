@@ -1,1 +1,1 @@
-[Redirect](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-Quantum-crasher)
+[Redirect](https://github.com/urShadow/Pawn.RakNet/wiki/Unoccupied-sync-validity-checks)
