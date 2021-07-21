@@ -1,1 +1,1 @@
-[Redirect](https://github.com/urShadow/Pawn.RakNet/wiki/Additional-unoccupied-sync-validity-checks)
+[Redirect](https://github.com/urShadow/Pawn.RakNet/wiki/Unoccupied-sync-validity-checks)
