@@ -19,7 +19,7 @@ Called every time a player updates his state on foot.
 | `PR_UINT8` | armour | The armour of a player |
 | `PR_BITS` (2) | additionalKey | Additional key a player is pressing |
 | `PR_BITS` (6) | weaponId | The ID of the weapon a player is currently holding |
-| `PR_UINT8` | specialAction | The [special action](https://open.mp/docs/scripting/resources/specialactions) of a player |
+| `PR_UINT8` | specialAction | The [special action](https://team.sa-mp.com/wiki/Special_Actions) of a player |
 | `PR_FLOAT3` | velocity | The velocity of a player on the X, Y and Z axes |
 | `PR_FLOAT3` | surfingOffsets | The surfing offsets of a player on the X, Y and Z axes (relative to the surfingVehicleId). 0.0 on all offsets if the player isn't surfing |
 | `PR_UINT16` | surfingVehicleId | The ID of the vehicle/object that the player is surfing on (0 if none) |
