@@ -2,7 +2,7 @@ Language: **English** | [Русский](https://github.com/urShadow/Pawn.RakNet
 # Pawn.RakNet
 Plugin for **SA:MP** server that allows you to analyze RakNet traffic
 ## Main features
-* Capture, modify, and stop processing incoming/outcoming packets and RPCs
+* Capture, modify, and stop processing incoming/outgoing packets and RPCs
 * Send packets and RPCs to player
 * Emulate packets and RPCs from player
 ## Download
