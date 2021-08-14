@@ -1,7 +1,7 @@
 # InCarSync (packetid: 200)
 
 **Destination:**  
-Incoming/Outcoming
+Incoming/Outgoing
 
 **Description:**  
 Called every time a player updates his state in vehicle as a driver.
