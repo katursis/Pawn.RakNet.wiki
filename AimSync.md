@@ -1,7 +1,7 @@
 # AimSync (packetid: 203)
 
 **Destination:**  
-Incoming/Outcoming
+Incoming/Outgoing
 
 **Description:**  
 Called when a player is aiming or about once per second if not.
