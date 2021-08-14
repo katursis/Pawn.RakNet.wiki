@@ -1,7 +1,7 @@
 # OnFootSync (packetid: 207)
 
 **Destination:**  
-Incoming/Outcgoing
+Incoming/Outgoing
 
 **Description:**  
 Called every time a player updates his state on foot.
