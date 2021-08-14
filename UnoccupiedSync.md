@@ -1,7 +1,7 @@
 # UnoccupiedSync (packetid: 209)
 
 **Destination:**  
-Incoming/Outcoming
+Incoming/Outgoing
 
 **Description:**  
 Called when a player updates the position of a vehicle he's not driving.
