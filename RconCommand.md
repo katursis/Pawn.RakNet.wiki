@@ -1,7 +1,7 @@
 # RconCommand (packetid: 201)
 
 **Destination:**  
-Incoming/Outcoming
+Incoming/Outgoing
 
 **Description:**  
 Called when a command is sent via the in-game "/rcon command".
