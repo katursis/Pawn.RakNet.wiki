@@ -1,7 +1,7 @@
 # TrailerSync (packetid: 210)
 
 **Destination:**  
-Incoming/Outcoming
+Incoming/Outgoing
 
 **Description:**  
 Called when a player updates the position of a trailer.
