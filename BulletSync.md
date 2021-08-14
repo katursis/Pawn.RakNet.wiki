@@ -1,7 +1,7 @@
 # BulletSync (packetid: 206)
 
 **Destination:**  
-Incoming/Outcoming
+Incoming/Outgoing
 
 **Description:**  
 Called when a player fires a shot from a weapon (only bullet weapons are supported).
