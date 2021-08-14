@@ -1,7 +1,7 @@
 # StatsUpdate (packetid: 205)
 
 **Destination:**  
-Incoming/Outcoming
+Incoming/Outgoing
 
 **Description:**  
 Called regularly, about once per second.
