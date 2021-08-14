@@ -1,7 +1,7 @@
 # PassengerSync (packetid: 211)
 
 **Destination:**  
-Incoming/Outcoming
+Incoming/Outgoing
 
 **Description:**  
 Called every time a player updates his state in vehicle as a passenger.
