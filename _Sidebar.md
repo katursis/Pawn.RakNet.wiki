@@ -16,6 +16,8 @@
         * [WeaponsUpdate](https://github.com/urShadow/Pawn.RakNet/wiki/WeaponsUpdate)
         * [StatsUpdate](https://github.com/urShadow/Pawn.RakNet/wiki/StatsUpdate)
         * [RconCommand](https://github.com/urShadow/Pawn.RakNet/wiki/RconCommand)
+        * [MarkersSync](https://github.com/katursis/Pawn.RakNet/wiki/MarkersSync)
+
 * **[Examples](https://github.com/urShadow/Pawn.RakNet/wiki/Examples)**
     * [Fix surfing invisible](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-surfing-invisible)
     * [Fix aimZ invisible](https://github.com/urShadow/Pawn.RakNet/wiki/Fix-aimZ-invisible)
@@ -25,3 +27,4 @@
     * [AntiVehicleSpawn](https://github.com/urShadow/Pawn.RakNet/wiki/AntiVehicleSpawn)
     * [Unoccupied sync validity checks](https://github.com/urShadow/Pawn.RakNet/wiki/Unoccupied-sync-validity-checks)
     * [IRawPacket usage](https://github.com/urShadow/Pawn.RakNet/wiki/IRawPacket-usage)
+    * [ID_AUTH_KEY](https://github.com/urShadow/Pawn.RakNet/wiki/1)
