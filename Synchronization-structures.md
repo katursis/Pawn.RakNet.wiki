@@ -15,7 +15,7 @@ enum PR_OnFootSync
     Float:PR_surfingOffsets[3],
     PR_surfingVehicleId,
     PR_animationId,
-    PR_animationFlags
+    PR_animationFlags,
 };
 ```
 ```pawn
@@ -36,7 +36,7 @@ enum PR_InCarSync
     PR_sirenState,
     PR_landingGearState,
     PR_trailerId,
-    Float:PR_trainSpeed
+    Float:PR_trainSpeed,
 };
 ```
 ```pawn
@@ -46,7 +46,7 @@ enum PR_TrailerSync
     Float:PR_position[3],
     Float:PR_quaternion[4],
     Float:PR_velocity[3],
-    Float:PR_angularVelocity[3]
+    Float:PR_angularVelocity[3],
 };
 ```
 ```pawn
@@ -62,7 +62,7 @@ enum PR_PassengerSync
     PR_lrKey,
     PR_udKey,
     PR_keys,
-    Float:PR_position[3]
+    Float:PR_position[3],
 };
 ```
 ```pawn
@@ -75,7 +75,7 @@ enum PR_UnoccupiedSync
     Float:PR_position[3],
     Float:PR_velocity[3],
     Float:PR_angularVelocity[3],
-    Float:PR_vehicleHealth
+    Float:PR_vehicleHealth,
 };
 ```
 ```pawn
@@ -87,7 +87,7 @@ enum PR_AimSync
     Float:PR_aimZ,
     PR_camZoom,
     PR_weaponState,
-    PR_aspectRatio
+    PR_aspectRatio,
 };
 ```
 ```pawn
@@ -98,7 +98,7 @@ enum PR_BulletSync
     Float:PR_origin[3],
     Float:PR_hitPos[3],
     Float:PR_offsets[3],
-    PR_weaponId
+    PR_weaponId,
 };
 ```
 ```pawn
@@ -107,7 +107,7 @@ enum PR_SpectatingSync
     PR_lrKey,
     PR_udKey,
     PR_keys,
-    Float:PR_position[3]
+    Float:PR_position[3],
 };
 ```
 ```pawn
@@ -130,19 +130,19 @@ enum PR_WeaponsUpdate
     PR_slotWeaponId[PR_MAX_WEAPON_SLOTS],
     PR_slotWeaponAmmo[PR_MAX_WEAPON_SLOTS],
 
-    PR_slotUpdated[PR_MAX_WEAPON_SLOTS] // Pawn.RakNet internal helping field
+    PR_slotUpdated[PR_MAX_WEAPON_SLOTS], // Pawn.RakNet internal helping field
 };
 ```
 ```pawn
 enum PR_StatsUpdate
 {
     PR_money,
-    PR_drunkLevel
+    PR_drunkLevel,
 };
 ```
 ```pawn
 enum PR_RconCommand
 {
-    PR_command[256]
+    PR_command[256],
 };
 ```
