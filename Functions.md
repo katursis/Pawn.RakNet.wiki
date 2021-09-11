@@ -1,8 +1,8 @@
 ## Natives
 **playerid = -1 means broadcast to all players**
 ```pawn
-native PR_SendPacket(BitStream:bs, playerid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED);
-native PR_SendRPC(BitStream:bs, playerid, rpcid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED);
+native PR_SendPacket(BitStream:bs, playerid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED, orderingchannel = 0);
+native PR_SendRPC(BitStream:bs, playerid, rpcid, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED, orderingchannel = 0);
 ```
 ```pawn
 native PR_EmulateIncomingPacket(BitStream:bs, playerid);
@@ -30,7 +30,7 @@ native BS_GetNumberOfBitsAllocated(BitStream:bs, &number);
 native BS_WriteValue(BitStream:bs, {PR_ValueType, Float, _}:...);
 native BS_ReadValue(BitStream:bs, {PR_ValueType, Float, _}:...);
 
-native PR_RegHandler(id, const publicname[], PR_HandlerType:type);
+native PR_RegHandler(eventid, const publicname[], PR_HandlerType:type);
 ```
 ## Stocks
 ```pawn
@@ -41,28 +41,39 @@ stock PR_SendPacketToVehicleStream(BitStream:bs, vehicleid, excludedplayerid = I
 stock PR_SendRPCToVehicleStream(BitStream:bs, vehicleid, rpcid, excludedplayerid = INVALID_PLAYER_ID, PR_PacketPriority:priority = PR_HIGH_PRIORITY, PR_PacketReliability:reliability = PR_RELIABLE_ORDERED);
 ```
 ```pawn
-stock BS_ReadOnFootSync(BitStream:bs, data[PR_OnFootSync], outcoming = false);
-stock BS_ReadInCarSync(BitStream:bs, data[PR_InCarSync], outcoming = false);
+stock BS_ReadOnFootSync(BitStream:bs, data[PR_OnFootSync], outgoing = false);
+stock BS_ReadInCarSync(BitStream:bs, data[PR_InCarSync], outgoing = false);
 stock BS_ReadTrailerSync(BitStream:bs, data[PR_TrailerSync]);
 stock BS_ReadPassengerSync(BitStream:bs, data[PR_PassengerSync]);
 stock BS_ReadUnoccupiedSync(BitStream:bs, data[PR_UnoccupiedSync]);
 stock BS_ReadAimSync(BitStream:bs, data[PR_AimSync]);
 stock BS_ReadBulletSync(BitStream:bs, data[PR_BulletSync]);
 stock BS_ReadSpectatingSync(BitStream:bs, data[PR_SpectatingSync]);
+stock BS_ReadMarkersSync(BitStream:bs, data[PR_MarkersSync]);
 stock BS_ReadWeaponsUpdate(BitStream:bs, data[PR_WeaponsUpdate]);
+stock BS_ReadStatsUpdate(BitStream:bs, data[PR_StatsUpdate]);
+stock BS_ReadRconCommand(BitStream:bs, data[PR_RconCommand]);
 
-stock BS_WriteOnFootSync(BitStream:bs, data[PR_OnFootSync], outcoming = false);
-stock BS_WriteInCarSync(BitStream:bs, data[PR_InCarSync], outcoming = false);
+stock BS_WriteOnFootSync(BitStream:bs, data[PR_OnFootSync], outgoing = false);
+stock BS_WriteInCarSync(BitStream:bs, data[PR_InCarSync], outgoing = false);
 stock BS_WriteTrailerSync(BitStream:bs, data[PR_TrailerSync]);
 stock BS_WritePassengerSync(BitStream:bs, data[PR_PassengerSync]);
 stock BS_WriteUnoccupiedSync(BitStream:bs, data[PR_UnoccupiedSync]);
 stock BS_WriteAimSync(BitStream:bs, data[PR_AimSync]);
 stock BS_WriteBulletSync(BitStream:bs, data[PR_BulletSync]);
 stock BS_WriteSpectatingSync(BitStream:bs, data[PR_SpectatingSync]);
+stock BS_WriteMarkersSync(BitStream:bs, data[PR_MarkersSync]);
 stock BS_WriteWeaponsUpdate(BitStream:bs, data[PR_WeaponsUpdate]);
+stock BS_WriteStatsUpdate(BitStream:bs, data[PR_StatsUpdate]);
+stock BS_WriteRconCommand(BitStream:bs, data[PR_RconCommand]);
 
 stock BS_PackHealthArmour(health, armour, &healthArmour);
 stock BS_UnpackHealthArmour(healthArmour, &health, &armour);
+
+stock BS_PackAspectRatio(Float:value);
+stock Float:BS_UnpackAspectRatio(value);
+stock BS_PackCameraZoom(Float:value);
+stock Float:BS_UnpackCameraZoom(value);
 ```
 ## Macroses
 ```pawn
