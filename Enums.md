@@ -1,3 +1,4 @@
+```pawn
     enum PR_EventType
     {
         PR_INCOMING_PACKET,
@@ -67,3 +68,4 @@
         PR_RELIABLE_ORDERED, // this message is reliable and will arrive in the order you sent it. Messages will be delayed while waiting for out of order messages. Same overhead as UNRELIABLE_SEQUENCED
         PR_RELIABLE_SEQUENCED, // this message is reliable and will arrive in the sequence you sent it. Out or order messages will be dropped. Same overhead as UNRELIABLE_SEQUENCED
     };
+```
