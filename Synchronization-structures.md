@@ -119,7 +119,7 @@ enum PR_MarkersSync
     PR_playerPositionY[MAX_PLAYERS],
     PR_playerPositionZ[MAX_PLAYERS],
 
-    PR_playerIsParticipant[MAX_PLAYERS] // internal helping field
+    PR_playerIsParticipant[MAX_PLAYERS], // Pawn.RakNet internal helping field
 };
 ```
 ```pawn
@@ -130,7 +130,7 @@ enum PR_WeaponsUpdate
     PR_slotWeaponId[PR_MAX_WEAPON_SLOTS],
     PR_slotWeaponAmmo[PR_MAX_WEAPON_SLOTS],
 
-    PR_slotUpdated[PR_MAX_WEAPON_SLOTS] // internal helping field
+    PR_slotUpdated[PR_MAX_WEAPON_SLOTS] // Pawn.RakNet internal helping field
 };
 ```
 ```pawn
