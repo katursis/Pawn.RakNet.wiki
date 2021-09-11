@@ -27,4 +27,4 @@
     * [AntiVehicleSpawn](https://github.com/urShadow/Pawn.RakNet/wiki/AntiVehicleSpawn)
     * [Unoccupied sync validity checks](https://github.com/urShadow/Pawn.RakNet/wiki/Unoccupied-sync-validity-checks)
     * [IRawPacket usage](https://github.com/urShadow/Pawn.RakNet/wiki/IRawPacket-usage)
-    * [ID_AUTH_KEY](https://github.com/urShadow/Pawn.RakNet/wiki/1)
+    * [Reading ID_AUTH_KEY](https://github.com/katursis/Pawn.RakNet/wiki/Reading-ID_AUTH_KEY)
