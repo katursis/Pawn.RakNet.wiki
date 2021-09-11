@@ -1,10 +1,10 @@
 Язык: [English](https://github.com/urShadow/Pawn.RakNet/wiki/Home) | **Русский**
 # Pawn.RakNet
-Плагин для сервера **SA:MP**, который позволяет вам анализировать трафик RakNet
+Плагин для сервера **SA:MP 0.3.7**, который позволяет вам перехватывать и анализировать трафик RakNet
 ## Основные возможности
-* Перехват, изменение и остановка обработки входящих/исходящих пакетов и RPC
-* Отправка пакетов и RPC игроку
-* Эмуляция пакетов и RPC от игрока
+* Перехват, изменение и фильтрация входящих/исходящих пакетов и RPC
+* Отправка своих пакетов и RPC игроку
+* Эмуляция входящих пакетов и RPC от игрока
 ## Скачать
 * [Pawn.RakNet](https://github.com/urShadow/Pawn.RakNet/releases)
 ## Установка
@@ -25,17 +25,22 @@
 **Значения в круглых скобках являются значениями по умолчанию**
 * InterceptIncomingPacket (**true**)
 * InterceptIncomingRPC (**true**)
-* InterceptOutcomingPacket (**true**)
-* InterceptOutcomingRPC (**true**)
+* InterceptOutgoingPacket (**true**)
+* InterceptOutgoingRPC (**true**)
 * InterceptIncomingRawPacket (**true**)
-* UseCaching (**false**) **[несовместимо с YSI]**
+* InterceptIncomingInternalPacket (**false**)
+* InterceptOutgoingInternalPacket (**false**)
+* WhiteListInternalPackets (**[]**) - вы можете перечислить конкретные идентификаторы пакетов в этом массиве, чтобы перехватывать только их в пабликах OnIncomingInternalPacket/OnOutgoingInternalPacket
+* UseCaching (**false**) **[включенное кэширование несовместимо с YSI]**
 
 ## Компиляция
 * Windows
     * git clone --recursive https://github.com/urShadow/Pawn.RakNet.git
-    * Откройте Pawn.RakNet/pawnraknet.sln
+    * Сгенерируйте файлы проекта с помощью CMake
+    * Откройте pawnraknet.sln
     * Сборка -> Собрать решение
 * Linux
     * git clone --recursive https://github.com/urShadow/Pawn.RakNet.git
     * cd Pawn.RakNet
+    * cmake CMakeLists.txt
     * make
