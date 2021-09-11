@@ -119,7 +119,7 @@ enum PR_MarkersSync
     PR_playerPositionY[MAX_PLAYERS],
     PR_playerPositionZ[MAX_PLAYERS],
 
-    PR_playerIsParticipant[MAX_PLAYERS], // internal helping field
+    PR_playerIsParticipant[MAX_PLAYERS] // internal helping field
 };
 ```
 ```pawn
