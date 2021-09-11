@@ -1,10 +1,10 @@
 Language: **English** | [Русский](https://github.com/urShadow/Pawn.RakNet/wiki/Home_RU)
 # Pawn.RakNet
-Plugin for **SA:MP** server that allows you to analyze RakNet traffic
+Plugin for **SA:MP 0.3.7** server that allows you to capture and analyze RakNet traffic
 ## Main features
-* Capture, modify, and stop processing incoming/outgoing packets and RPCs
-* Send packets and RPCs to player
-* Emulate packets and RPCs from player
+* Capture, modify, filter incoming/outgoing packets and RPCs
+* Send your own packets and RPCs to a player
+* Emulate incoming packets and RPCs from a player
 ## Download
 * [Pawn.RakNet](https://github.com/urShadow/Pawn.RakNet/releases)
 ## Installing
@@ -25,17 +25,22 @@ Plugin for **SA:MP** server that allows you to analyze RakNet traffic
 **The values in parentheses are default values**
 * InterceptIncomingPacket (**true**)
 * InterceptIncomingRPC (**true**)
-* InterceptOutcomingPacket (**true**)
-* InterceptOutcomingRPC (**true**)
+* InterceptOutgoingPacket (**true**)
+* InterceptOutgoingRPC (**true**)
 * InterceptIncomingRawPacket (**true**)
-* UseCaching (**false**) **[incompatible with YSI includes]**
+* InterceptIncomingInternalPacket (**false**)
+* InterceptOutgoingInternalPacket (**false**)
+* WhiteListInternalPackets (**[]**) - you can enumerate specific packet ids in that array to intercept only them in OnIncomingInternalPacket/OnOutgoingInternalPacket
+* UseCaching (**false**) **[enabled caching is incompatible with YSI includes]**
 
 ## Compilation
 * Windows
     * git clone --recursive https://github.com/urShadow/Pawn.RakNet.git
-    * Open Pawn.RakNet/pawnraknet.sln
+    * Generate project files using CMake
+    * Open pawnraknet.sln
     * Build -> Build Solution
 * Linux
     * git clone --recursive https://github.com/urShadow/Pawn.RakNet.git
     * cd Pawn.RakNet
+    * cmake CMakeLists.txt
     * make
