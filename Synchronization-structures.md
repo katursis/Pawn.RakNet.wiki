@@ -111,6 +111,18 @@ enum PR_SpectatingSync
 };
 ```
 ```pawn
+enum PR_MarkersSync
+{
+    PR_numberOfPlayers,
+    PR_playerIsActive[MAX_PLAYERS],
+    PR_playerPositionX[MAX_PLAYERS],
+    PR_playerPositionY[MAX_PLAYERS],
+    PR_playerPositionZ[MAX_PLAYERS],
+
+    PR_playerIsParticipant[MAX_PLAYERS], // internal helping field
+};
+```
+```pawn
 enum PR_WeaponsUpdate
 {
     PR_targetId,
