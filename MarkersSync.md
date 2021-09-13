@@ -10,7 +10,7 @@ Called when one of the streamed players updates his position, otherwise about on
 | Value type | Parameter | Short description |
 |----------|----------|----------|
 | `PR_UINT8` | packetId | The ID of the packet |
-| `PR_INT32` | numberOfPlayers | The number of players whose map markers need to be updated (0 if nothing to update) |
+| `PR_INT32` | numberOfPlayers | The number of players whose map markers need to be updated |
 | `PR_UINT16` | playerId | ID of the player whose map marker needs to be updated |
 | `PR_CBOOL` | isActive | Whether this player in AFK or not |
 | `PR_INT16` | playerPositionX | Only makes sense if `isActive` is true |
