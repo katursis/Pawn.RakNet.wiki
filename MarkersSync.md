@@ -14,9 +14,9 @@ TODO
 | `PR_INT32` | numberOfPlayers | TODO |
 | `PR_UINT16` | playerId | TODO |
 | `PR_CBOOL` | isActive | TODO |
-| `PR_INT16` | playerPositionX | TODO |
-| `PR_INT16` | playerPositionY | TODO |
-| `PR_INT16` | playerPositionZ | TODO |
+| `PR_INT16` | playerPositionX | Only makes sense if `isActive` is true |
+| `PR_INT16` | playerPositionY | Only makes sense if `isActive` is true |
+| `PR_INT16` | playerPositionZ | Only makes sense if `isActive` is true |
 
 **Note:**  
 `playerId`, `isActive`, `playerPositionX`, `playerPositionY` and `playerPositionZ` are duplicated a few times according to the value in `numberOfPlayers`.
