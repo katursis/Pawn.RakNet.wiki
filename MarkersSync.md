@@ -12,7 +12,7 @@ Called when one of the players updates his position, otherwise about once every 
 | `PR_UINT8` | packetId | The ID of the packet |
 | `PR_INT32` | numberOfPlayers | The number of players whose map markers need to be updated |
 | `PR_UINT16` | playerId | The ID of the player whose map marker needs to be updated |
-| `PR_CBOOL` | isActive | Whether the player marker is active or not |
+| `PR_CBOOL` | isActive | Whether the player's marker is active or not |
 | `PR_INT16` | playerPositionX | The position of a marker on the X axis (only makes sense if `isActive` is true) |
 | `PR_INT16` | playerPositionY | The position of a marker on the Y axis (only makes sense if `isActive` is true) |
 | `PR_INT16` | playerPositionZ | The position of a marker on the Z axis (only makes sense if `isActive` is true) |
