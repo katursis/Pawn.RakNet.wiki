@@ -12,10 +12,10 @@ Called when one of the streamed players updates his position, otherwise about on
 | `PR_UINT8` | packetId | The ID of the packet |
 | `PR_INT32` | numberOfPlayers | The number of players whose map markers need to be updated |
 | `PR_UINT16` | playerId | ID of the player whose map marker needs to be updated |
-| `PR_CBOOL` | isActive | Whether this player spawned or not |
-| `PR_INT16` | playerPositionX | Only makes sense if `isActive` is true |
-| `PR_INT16` | playerPositionY | Only makes sense if `isActive` is true |
-| `PR_INT16` | playerPositionZ | Only makes sense if `isActive` is true |
+| `PR_CBOOL` | isActive | Whether this player is spawned or not |
+| `PR_INT16` | playerPositionX | The position of a marker on the X axis. Only makes sense if `isActive` is true |
+| `PR_INT16` | playerPositionY | The position of a marker on the Y axis. Only makes sense if `isActive` is true |
+| `PR_INT16` | playerPositionZ | The position of a marker on the Z axis. Only makes sense if `isActive` is true |
 
 **Note:**  
 `playerId`, `isActive`, `playerPositionX`, `playerPositionY` and `playerPositionZ` are duplicated a few times according to the value in `numberOfPlayers`.
