@@ -25,7 +25,7 @@ TODO
 ```pawn
 const MARKERS_SYNC = 208;
 
-IPacket:MARKERS_SYNC(playerid, BitStream:bs)
+OPacket:MARKERS_SYNC(playerid, BitStream:bs)
 {
     new markersSync[PR_MarkersSync];
 
