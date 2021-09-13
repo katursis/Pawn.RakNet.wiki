@@ -4,7 +4,7 @@
 Outgoing
 
 **Description:**  
-Called when one of the streamed players updates his position, otherwise about once every 3 seconds.
+Called when one of the players updates his position, otherwise about once every 3 seconds.
 
 **Parameters:**
 | Value type | Parameter | Short description |
