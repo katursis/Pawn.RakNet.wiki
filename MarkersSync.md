@@ -4,8 +4,7 @@
 Outgoing
 
 **Description:** 
-
-TODO
+Called when one of the players in the stream zone updates their position, otherwise about once every three seconds.
 
 **Parameters:**
 | Value type | Parameter | Short description |
