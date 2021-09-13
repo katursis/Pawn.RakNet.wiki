@@ -18,7 +18,7 @@ Called when one of the streamed players updates his position, otherwise about on
 | `PR_INT16` | playerPositionZ | The position of a marker on the Z axis (only makes sense if `isActive` is true) |
 
 **Note:**  
-`playerId`, `isActive`, `playerPositionX`, `playerPositionY` and `playerPositionZ` are duplicated a few times according to the value in `numberOfPlayers`, for each player in the list.
+`playerId`, `isActive`, `playerPositionX`, `playerPositionY` and `playerPositionZ` are duplicated a few times according to the value in `numberOfPlayers`, for each player in the order.
 
 **Example:**
 ```pawn
