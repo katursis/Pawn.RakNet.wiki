@@ -3,7 +3,7 @@
 **Destination:**  
 Outgoing
 
-**Description:** 
+**Description:**  
 Called when one of the streamed players updates their position, otherwise about once every 3 seconds.
 
 **Parameters:**
