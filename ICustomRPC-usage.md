@@ -1,4 +1,3 @@
-### Example
 ```pawn
 ICustomRPC:255(playerid, BitStream:bs)
 {
