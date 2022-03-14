@@ -27,7 +27,7 @@ Called every time a player updates his state on foot.
 | `PR_INT16` | animationFlags | Additional flags of the current animation |
 
 **Note:**  
-If player is surfing on an object, `surfingVehicleId` will store it's ID as "objectid + MAX_VEHICLES (offset)".
+If player is surfing on an object, `surfingVehicleId` will store it's ID as "MAX_VEHICLES (offset) + objectid".
 
 **Related SA-MP callbacks:**
 * OnPlayerUpdate (when player state is PLAYER_STATE_ONFOOT)
