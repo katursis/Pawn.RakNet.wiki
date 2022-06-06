@@ -14,12 +14,6 @@ IPacket:UNOCCUPIED_SYNC(playerid, BitStream:bs)
     BS_ReadUnoccupiedSync(bs, unoccupiedData);
 
     if ((
-            IsNaN(unoccupiedData[PR_roll][0]) ||
-            IsNaN(unoccupiedData[PR_roll][1]) ||
-            IsNaN(unoccupiedData[PR_roll][2]) ||
-            IsNaN(unoccupiedData[PR_direction][0]) ||
-            IsNaN(unoccupiedData[PR_direction][1]) ||
-            IsNaN(unoccupiedData[PR_direction][2]) ||
             IsNaN(unoccupiedData[PR_position][0]) ||
             IsNaN(unoccupiedData[PR_position][1]) ||
             IsNaN(unoccupiedData[PR_position][2]) ||
