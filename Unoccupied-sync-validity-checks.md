@@ -39,9 +39,11 @@ IPacket:UNOCCUPIED_SYNC(playerid, BitStream:bs)
             floatabs(unoccupiedData[PR_velocity][1]) >= 100.0 ||
             floatabs(unoccupiedData[PR_velocity][2]) >= 100.0
         ) || (
-            unoccupiedData[PR_roll][0] * unoccupiedData[PR_direction][0] +
-            unoccupiedData[PR_roll][1] * unoccupiedData[PR_direction][1] +
-            unoccupiedData[PR_roll][2] * unoccupiedData[PR_direction][2] >= 0.000001
+            floatabs(
+                unoccupiedData[PR_roll][0] * unoccupiedData[PR_direction][0] +
+                unoccupiedData[PR_roll][1] * unoccupiedData[PR_direction][1] +
+                unoccupiedData[PR_roll][2] * unoccupiedData[PR_direction][2]
+            ) >= 0.000001
         ) || (
             floatabs(
                 1.0 - VectorSize(
