@@ -32,6 +32,7 @@
 * InterceptOutgoingInternalPacket (**false**)
 * WhiteListInternalPackets (**[]**) - вы можете перечислить конкретные идентификаторы пакетов в этом массиве, чтобы перехватывать только их в пабликах OnIncomingInternalPacket/OnOutgoingInternalPacket
 * UseCaching (**false**) **[включенное кэширование несовместимо с YSI]**
+* LogAmxErrors (**true**)
 
 ## Компиляция
 * Windows
