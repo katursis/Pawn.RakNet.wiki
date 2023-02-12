@@ -32,6 +32,7 @@ Plugin for **SA:MP 0.3.7** server that allows you to capture and analyze RakNet 
 * InterceptOutgoingInternalPacket (**false**)
 * WhiteListInternalPackets (**[]**) - you can enumerate specific packet ids in that array to intercept only them in OnIncomingInternalPacket/OnOutgoingInternalPacket
 * UseCaching (**false**) **[enabled caching is incompatible with YSI includes]**
+* LogAmxErrors (**true**)
 
 ## Compilation
 * Windows
