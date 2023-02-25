@@ -10,8 +10,7 @@ stock IsVehicleUpsideDown(vehicleid)
     GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
     return (
         floatabs(
-            atan2(
-                2 * (quat_y * quat_z + quat_w * quat_x),
+            atan2(2 * (quat_y * quat_z + quat_w * quat_x),
                 quat_w * quat_w - quat_x * quat_x - quat_y * quat_y + quat_z * quat_z
             )
         ) > 90.0
@@ -59,8 +58,7 @@ stock IsVehicleUpsideDown(vehicleid)
     GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
     return (
         floatabs(
-            atan2(
-                2 * (quat_y * quat_z + quat_w * quat_x),
+            atan2(2 * (quat_y * quat_z + quat_w * quat_x),
                 quat_w * quat_w - quat_x * quat_x - quat_y * quat_y + quat_z * quat_z
             )
         ) > 90.0
@@ -92,8 +90,8 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 
     // If car above the water MapAndreas return a height 0.0
     if (health >= 250.0 &&
-        Z != 0.0 &&
-        !IsVehicleUpsideDown(vehicleid)
+        !IsVehicleUpsideDown(vehicleid) &&
+        Z != 0.0
     ) {
         return 0;
     }
@@ -112,8 +110,7 @@ stock IsVehicleUpsideDown(vehicleid)
     GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
     return (
         floatabs(
-            atan2(
-                2 * (quat_y * quat_z + quat_w * quat_x),
+            atan2(2 * (quat_y * quat_z + quat_w * quat_x),
                 quat_w * quat_w - quat_x * quat_x - quat_y * quat_y + quat_z * quat_z
             )
         ) > 90.0
