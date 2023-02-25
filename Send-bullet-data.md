@@ -6,8 +6,7 @@ stock SendBulletData(fromplayerid, toplayerid, data[PR_BulletSync])
 {
     new BitStream:bs = BS_New();
 
-    BS_WriteValue(
-        bs,
+    BS_WriteValue(bs,
         PR_UINT8, BULLET_SYNC,
         PR_UINT16, fromplayerid
     );
