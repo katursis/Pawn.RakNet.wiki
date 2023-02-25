@@ -2,7 +2,7 @@
 
 ## Variant 1: base check
 ```pawn
-new VehicleDestroyed = 136;
+const VehicleDestroyed = 136;
 
 stock IsVehicleUpsideDown(vehicleid)
 {
@@ -50,7 +50,7 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 
 ## Variant 2: check if vehicle is not in water (MapAndreas required)
 ```pawn
-new VehicleDestroyed = 136;
+const VehicleDestroyed = 136;
 
 stock IsVehicleUpsideDown(vehicleid)
 {
@@ -101,7 +101,7 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 
 ## Variant 3: check if vehicle is not in water (ColAndreas required)
 ```pawn
-new VehicleDestroyed = 136;
+const VehicleDestroyed = 136;
 
 stock IsVehicleUpsideDown(vehicleid)
 {
