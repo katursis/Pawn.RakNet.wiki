@@ -39,8 +39,9 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 
     GetVehicleHealth(vehicleid, health);
 
-    if (health >= 250.0 && !IsVehicleUpsideDown(vehicleid))
-    {
+    if (health >= 250.0 &&
+        !IsVehicleUpsideDown(vehicleid)
+    ) {
         return 0;
     }
 
