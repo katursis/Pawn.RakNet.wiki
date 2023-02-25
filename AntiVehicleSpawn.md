@@ -140,8 +140,8 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 
     if (health >= 250.0 &&
         !CA_IsVehicleInWater(vehicleid, depth, vehicledepth) &&
-        !IsVehicleUpsideDown(vehicleid))
-    {
+        !IsVehicleUpsideDown(vehicleid)
+    ) {
         return 0;
     }
 
