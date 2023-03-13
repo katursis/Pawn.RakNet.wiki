@@ -7,8 +7,6 @@ All the types of variables which are given there can be translated as:
 - `float`, `bool` => `PR_FLOAT`, `PR_BOOL`
 - `char[]` => `PR_STRING`
 
-Compressed types:
-- `CINT8`, `CINT16` and `CINT32` => `PR_CINT8`, `PR_CINT16` and `PR_CINT32`
-- `CUINT8`, `CUINT16` and `CUINT32` => `PR_CUINT8`, `PR_CUINT16` and `PR_CUINT32`
-- `CFLOAT`, `CBOOL` => `PR_CFLOAT`, `PR_CBOOL`
+Other types found there:
+- `2_BITS`, `6_BITS` => `PR_BITS`
 - `CSTRING` => `PR_CSTRING`
