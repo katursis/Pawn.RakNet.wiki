@@ -6,5 +6,4 @@ All the types of variables which are given there can be translated as:
 - `UINT8`, `UINT16` and `UINT32` => `PR_UINT8`, `PR_UINT16` and `PR_UINT32`
 - `float`, `bool` => `PR_FLOAT`, `PR_BOOL`
 - `char[]` => `PR_STRING`
-- `2_BITS`, `6_BITS` => `PR_BITS`
 - `CSTRING` => `PR_CSTRING`
