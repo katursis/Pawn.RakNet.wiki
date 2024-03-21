@@ -8,7 +8,8 @@ stock IsVehicleUpsideDown(vehicleid)
 {
     new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
 
-    if (!GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z)) {
+    if (!GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z))
+    {
         return 0;
     }
 
@@ -27,7 +28,8 @@ IRPC:VehicleDestroyed(playerid, BitStream:bs)
 
     BS_ReadUint16(bs, vehicleid);
 
-    if (GetVehicleModel(vehicleid) < 400) {
+    if (GetVehicleModel(vehicleid) < 400)
+    {
         return 0;
     }
 
@@ -59,7 +61,8 @@ stock IsVehicleUpsideDown(vehicleid)
 {
     new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
 
-    if (!GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z)) {
+    if (!GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z))
+    {
         return 0;
     }
 
@@ -78,7 +81,8 @@ IRPC:VehicleDestroyed(playerid, BitStream:bs)
 
     BS_ReadUint16(bs, vehicleid);
 
-    if (GetVehicleModel(vehicleid) < 400) {
+    if (GetVehicleModel(vehicleid) < 400)
+    {
         return 0;
     }
 
@@ -114,7 +118,8 @@ stock IsVehicleUpsideDown(vehicleid)
 {
     new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
 
-    if (!GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z)) {
+    if (!GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z))
+    {
         return 0;
     }
 
@@ -133,7 +138,8 @@ IRPC:VehicleDestroyed(playerid, BitStream:bs)
 
     BS_ReadUint16(bs, vehicleid);
 
-    if (GetVehicleModel(vehicleid) < 400) {
+    if (GetVehicleModel(vehicleid) < 400)
+    {
         return 0;
     }
 
