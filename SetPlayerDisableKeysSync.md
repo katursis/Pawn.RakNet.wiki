@@ -17,14 +17,14 @@ new gPlayerDisabledKeys[MAX_PLAYERS][eDisabledKeys];
 
 stock ProcessDisabledKeys(playerid, &lrKey, &udKey, &keys)
 {
-    if ((lrKey == KEY_LEFT && gPlayerDisabledKeys[playerid][Disable_LeftKey]) ||
-        (lrKey == KEY_RIGHT && gPlayerDisabledKeys[playerid][Disable_RightKey])
+    if ((lrKey == KEY_LEFT && gPlayerDisabledKeys[playerid][Disable_LeftKey])
+        || (lrKey == KEY_RIGHT && gPlayerDisabledKeys[playerid][Disable_RightKey])
     ) {
         lrKey = 0;
     }
 
-    if ((udKey == KEY_UP && gPlayerDisabledKeys[playerid][Disable_UpKey]) ||
-        (udKey == KEY_DOWN && gPlayerDisabledKeys[playerid][Disable_DownKey])
+    if ((udKey == KEY_UP && gPlayerDisabledKeys[playerid][Disable_UpKey])
+        || (udKey == KEY_DOWN && gPlayerDisabledKeys[playerid][Disable_DownKey])
     ) {
         udKey = 0;
     }
