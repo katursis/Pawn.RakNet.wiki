@@ -41,8 +41,8 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 
     GetVehicleHealth(vehicleid, health);
 
-    if (health >= 250.0 &&
-        !IsVehicleUpsideDown(vehicleid)
+    if (health >= 250.0
+        && !IsVehicleUpsideDown(vehicleid)
     ) {
         return 0;
     }
@@ -95,9 +95,9 @@ public OnVehicleRequestDeath(vehicleid, killerid)
     GetVehicleHealth(vehicleid, health);
 
     // If car above the water MapAndreas return a height 0.0
-    if (health >= 250.0 &&
-        !IsVehicleUpsideDown(vehicleid) &&
-        Z != 0.0
+    if (health >= 250.0
+        && !IsVehicleUpsideDown(vehicleid)
+        && Z != 0.0
     ) {
         return 0;
     }
@@ -147,9 +147,9 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 
     GetVehicleHealth(vehicleid, health);
 
-    if (health >= 250.0 &&
-        !CA_IsVehicleInWater(vehicleid, depth, vehicledepth) &&
-        !IsVehicleUpsideDown(vehicleid)
+    if (health >= 250.0
+        && !CA_IsVehicleInWater(vehicleid, depth, vehicledepth)
+        && !IsVehicleUpsideDown(vehicleid)
     ) {
         return 0;
     }
