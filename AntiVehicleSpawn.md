@@ -7,7 +7,6 @@ const VehicleDestroyed = 136;
 stock IsVehicleUpsideDown(vehicleid)
 {
     new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
-
     if (!GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z)) return 0;
 
     return (
@@ -22,7 +21,6 @@ stock IsVehicleUpsideDown(vehicleid)
 IRPC:VehicleDestroyed(playerid, BitStream:bs)
 {
     new vehicleid;
-
     BS_ReadUint16(bs, vehicleid);
 
     if (GetVehicleModel(vehicleid) < 400) return 0;
@@ -34,7 +32,6 @@ forward OnVehicleRequestDeath(vehicleid, killerid);
 public OnVehicleRequestDeath(vehicleid, killerid)
 {
     new Float:health;
-
     GetVehicleHealth(vehicleid, health);
 
     if (health >= 250.0
@@ -54,7 +51,6 @@ const VehicleDestroyed = 136;
 stock IsVehicleUpsideDown(vehicleid)
 {
     new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
-
     if (!GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z)) return 0;
 
     return (
@@ -69,7 +65,6 @@ stock IsVehicleUpsideDown(vehicleid)
 IRPC:VehicleDestroyed(playerid, BitStream:bs)
 {
     new vehicleid;
-
     BS_ReadUint16(bs, vehicleid);
 
     if (GetVehicleModel(vehicleid) < 400) return 0;
@@ -105,7 +100,6 @@ const VehicleDestroyed = 136;
 stock IsVehicleUpsideDown(vehicleid)
 {
     new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
-
     if (!GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z)) return 0;
 
     return (
@@ -120,7 +114,6 @@ stock IsVehicleUpsideDown(vehicleid)
 IRPC:VehicleDestroyed(playerid, BitStream:bs)
 {
     new vehicleid;
-
     BS_ReadUint16(bs, vehicleid);
 
     if (GetVehicleModel(vehicleid) < 400) return 0;
@@ -132,7 +125,6 @@ forward OnVehicleRequestDeath(vehicleid, killerid);
 public OnVehicleRequestDeath(vehicleid, killerid)
 {
     new Float:health, Float:depth, Float:vehicledepth;
-
     GetVehicleHealth(vehicleid, health);
 
     if (health >= 250.0
