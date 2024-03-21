@@ -13,7 +13,8 @@ IPacket:AIM_SYNC(playerid, BitStream:bs)
     BS_IgnoreBits(bs, 8); // ignore packetid (byte)
     BS_ReadAimSync(bs, aimData);
 
-    if (IsNaN(aimData[PR_aimZ])) {
+    if (IsNaN(aimData[PR_aimZ]))
+    {
         return 0; // ignore bad packet
     }
 
@@ -36,7 +37,8 @@ IPacket:AIM_SYNC(playerid, BitStream:bs)
     BS_IgnoreBits(bs, 8); // ignore packetid (byte)
     BS_ReadAimSync(bs, aimData);
 
-    if (IsNaN(aimData[PR_aimZ])) {
+    if (IsNaN(aimData[PR_aimZ]))
+    {
         aimData[PR_aimZ] = 0.0;
 
         BS_SetWriteOffset(bs, 8);
