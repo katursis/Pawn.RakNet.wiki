@@ -25,10 +25,7 @@ IRPC:VehicleDestroyed(playerid, BitStream:bs)
 
     BS_ReadUint16(bs, vehicleid);
 
-    if (GetVehicleModel(vehicleid) < 400)
-    {
-        return 0;
-    }
+    if (GetVehicleModel(vehicleid) < 400) return 0;
 
     return OnVehicleRequestDeath(vehicleid, playerid);
 }
@@ -75,10 +72,7 @@ IRPC:VehicleDestroyed(playerid, BitStream:bs)
 
     BS_ReadUint16(bs, vehicleid);
 
-    if (GetVehicleModel(vehicleid) < 400)
-    {
-        return 0;
-    }
+    if (GetVehicleModel(vehicleid) < 400) return 0;
 
     return OnVehicleRequestDeath(vehicleid, playerid);
 }
@@ -129,10 +123,7 @@ IRPC:VehicleDestroyed(playerid, BitStream:bs)
 
     BS_ReadUint16(bs, vehicleid);
 
-    if (GetVehicleModel(vehicleid) < 400)
-    {
-        return 0;
-    }
+    if (GetVehicleModel(vehicleid) < 400) return 0;
 
     return OnVehicleRequestDeath(vehicleid, playerid);
 }
