@@ -7,10 +7,14 @@ const VehicleDestroyed = 136;
 stock IsVehicleUpsideDown(vehicleid)
 {
     new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
-    GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
+
+    if (!GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z)) {
+        return 0;
+    }
+
     return (
         floatabs(
-            atan2(2 * (quat_y * quat_z + quat_w * quat_x),
+            atan2((quat_y * quat_z + quat_w * quat_x) * 2.0,
                 quat_w * quat_w - quat_x * quat_x - quat_y * quat_y + quat_z * quat_z
             )
         ) > 90.0
@@ -23,8 +27,7 @@ IRPC:VehicleDestroyed(playerid, BitStream:bs)
 
     BS_ReadUint16(bs, vehicleid);
 
-    if (GetVehicleModel(vehicleid) < 400)
-    {
+    if (GetVehicleModel(vehicleid) < 400) {
         return 0;
     }
 
@@ -55,10 +58,14 @@ const VehicleDestroyed = 136;
 stock IsVehicleUpsideDown(vehicleid)
 {
     new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
-    GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
+
+    if (!GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z)) {
+        return 0;
+    }
+
     return (
         floatabs(
-            atan2(2 * (quat_y * quat_z + quat_w * quat_x),
+            atan2((quat_y * quat_z + quat_w * quat_x) * 2.0,
                 quat_w * quat_w - quat_x * quat_x - quat_y * quat_y + quat_z * quat_z
             )
         ) > 90.0
@@ -71,8 +78,7 @@ IRPC:VehicleDestroyed(playerid, BitStream:bs)
 
     BS_ReadUint16(bs, vehicleid);
 
-    if (GetVehicleModel(vehicleid) < 400)
-    {
+    if (GetVehicleModel(vehicleid) < 400) {
         return 0;
     }
 
@@ -107,10 +113,14 @@ const VehicleDestroyed = 136;
 stock IsVehicleUpsideDown(vehicleid)
 {
     new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
-    GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z);
+
+    if (!GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z)) {
+        return 0;
+    }
+
     return (
         floatabs(
-            atan2(2 * (quat_y * quat_z + quat_w * quat_x),
+            atan2((quat_y * quat_z + quat_w * quat_x) * 2.0,
                 quat_w * quat_w - quat_x * quat_x - quat_y * quat_y + quat_z * quat_z
             )
         ) > 90.0
@@ -123,8 +133,7 @@ IRPC:VehicleDestroyed(playerid, BitStream:bs)
 
     BS_ReadUint16(bs, vehicleid);
 
-    if (GetVehicleModel(vehicleid) < 400)
-    {
+    if (GetVehicleModel(vehicleid) < 400) {
         return 0;
     }
 
