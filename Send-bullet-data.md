@@ -12,7 +12,7 @@ stock SendBulletData(fromplayerid, toplayerid, data[PR_BulletSync])
     );
 
     BS_WriteBulletSync(bs, data);
-    BS_Send(bs, toplayerid);
+    PR_SendPacket(bs, toplayerid);
 
     BS_Delete(bs);
 }
