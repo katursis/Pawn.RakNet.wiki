@@ -8,18 +8,18 @@ stock IsVehicleUpsideDown(vehicleid)
 {
     new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
 
-    if (!GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z))
+    if (GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z))
     {
-        return 0;
+        return (
+            floatabs(
+                atan2((quat_y * quat_z + quat_w * quat_x) * 2.0,
+                    quat_w * quat_w - quat_x * quat_x - quat_y * quat_y + quat_z * quat_z
+                )
+            ) > 90.0
+        );
     }
 
-    return (
-        floatabs(
-            atan2((quat_y * quat_z + quat_w * quat_x) * 2.0,
-                quat_w * quat_w - quat_x * quat_x - quat_y * quat_y + quat_z * quat_z
-            )
-        ) > 90.0
-    );
+    return 0;
 }
 
 IRPC:VehicleDestroyed(playerid, BitStream:bs)
@@ -61,18 +61,18 @@ stock IsVehicleUpsideDown(vehicleid)
 {
     new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
 
-    if (!GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z))
+    if (GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z))
     {
-        return 0;
+        return (
+            floatabs(
+                atan2((quat_y * quat_z + quat_w * quat_x) * 2.0,
+                    quat_w * quat_w - quat_x * quat_x - quat_y * quat_y + quat_z * quat_z
+                )
+            ) > 90.0
+        );
     }
 
-    return (
-        floatabs(
-            atan2((quat_y * quat_z + quat_w * quat_x) * 2.0,
-                quat_w * quat_w - quat_x * quat_x - quat_y * quat_y + quat_z * quat_z
-            )
-        ) > 90.0
-    );
+    return 0;
 }
 
 IRPC:VehicleDestroyed(playerid, BitStream:bs)
@@ -118,18 +118,18 @@ stock IsVehicleUpsideDown(vehicleid)
 {
     new Float:quat_w, Float:quat_x, Float:quat_y, Float:quat_z;
 
-    if (!GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z))
+    if (GetVehicleRotationQuat(vehicleid, quat_w, quat_x, quat_y, quat_z))
     {
-        return 0;
+        return (
+            floatabs(
+                atan2((quat_y * quat_z + quat_w * quat_x) * 2.0,
+                    quat_w * quat_w - quat_x * quat_x - quat_y * quat_y + quat_z * quat_z
+                )
+            ) > 90.0
+        );
     }
 
-    return (
-        floatabs(
-            atan2((quat_y * quat_z + quat_w * quat_x) * 2.0,
-                quat_w * quat_w - quat_x * quat_x - quat_y * quat_y + quat_z * quat_z
-            )
-        ) > 90.0
-    );
+    return 0;
 }
 
 IRPC:VehicleDestroyed(playerid, BitStream:bs)
