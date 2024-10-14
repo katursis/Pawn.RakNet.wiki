@@ -10,8 +10,7 @@ IRPC:VehicleDestroyed(playerid, BitStream:bs)
 
     BS_ReadUint16(bs, vehicleid);
 
-    if (GetVehicleModel(vehicleid) < 400)
-    {
+    if (GetVehicleModel(vehicleid) < 400) {
         return 0;
     }
 
@@ -43,8 +42,7 @@ IRPC:VehicleDestroyed(playerid, BitStream:bs)
 
     BS_ReadUint16(bs, vehicleid);
 
-    if (GetVehicleModel(vehicleid) < 400)
-    {
+    if (GetVehicleModel(vehicleid) < 400) {
         return 0;
     }
 
@@ -58,8 +56,8 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 
     GetVehicleHealth(vehicleid, health);
 
-    if (health >= 250.0 &&
-        !CA_IsVehicleInWater(vehicleid, depth, vehicledepth)
+    if (health >= 250.0
+        && !CA_IsVehicleInWater(vehicleid, depth, vehicledepth)
     ) {
         return 0;
     }
