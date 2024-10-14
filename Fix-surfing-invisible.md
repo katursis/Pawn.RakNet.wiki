@@ -4,8 +4,7 @@ const PLAYER_SYNC = 207;
 
 public OnIncomingPacket(playerid, packetid, BitStream:bs)
 {
-    if (packetid == PLAYER_SYNC)
-    {
+    if (packetid == PLAYER_SYNC) {
         new onFootData[PR_OnFootSync];
 
         BS_IgnoreBits(bs, 8); // ignore packetid (byte)
@@ -32,8 +31,7 @@ const PLAYER_SYNC = 207;
 
 public OnIncomingPacket(playerid, packetid, BitStream:bs)
 {
-    if (packetid == PLAYER_SYNC)
-    {
+    if (packetid == PLAYER_SYNC) {
         new onFootData[PR_OnFootSync];
 
         BS_IgnoreBits(bs, 8); // ignore packetid (byte)
