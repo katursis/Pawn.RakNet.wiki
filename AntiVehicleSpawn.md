@@ -32,7 +32,7 @@ public OnVehicleRequestDeath(vehicleid, killerid)
 }
 ```
 
-## Variant 2: check if vehicle is not in water (ColAndreas required)
+## Variant 2: check vehicle in water (ColAndreas required)
 ```pawn
 const VehicleDestroyed = 136;
 
