@@ -1,4 +1,4 @@
-## Fix for crashers or hacks which make unoccupied vehicle invisible
+## Fix for cheats which make unoccupied vehicle invisible
 ```pawn
 #if !defined IsNaN
     #define IsNaN(%0) ((%0) != (%0))
@@ -37,29 +37,6 @@ IPacket:UNOCCUPIED_SYNC(playerid, BitStream:bs)
         || floatabs(unoccupiedData[PR_velocity][0]) >= 100.0
         || floatabs(unoccupiedData[PR_velocity][1]) >= 100.0
         || floatabs(unoccupiedData[PR_velocity][2]) >= 100.0
-    ) {
-        return 0; // ignore bad packet
-    }
-
-    if (floatabs(
-            unoccupiedData[PR_roll][0] * unoccupiedData[PR_direction][0] +
-            unoccupiedData[PR_roll][1] * unoccupiedData[PR_direction][1] +
-            unoccupiedData[PR_roll][2] * unoccupiedData[PR_direction][2]
-        ) >= 0.000001
-        || floatabs(
-            1.0 - VectorSize(
-                unoccupiedData[PR_roll][0],
-                unoccupiedData[PR_roll][1],
-                unoccupiedData[PR_roll][2]
-            )
-        ) >= 0.000001
-        || floatabs(
-            1.0 - VectorSize(
-                unoccupiedData[PR_direction][0],
-                unoccupiedData[PR_direction][1],
-                unoccupiedData[PR_direction][2]
-            )
-        ) >= 0.000001
     ) {
         return 0; // ignore bad packet
     }
